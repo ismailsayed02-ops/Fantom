@@ -1,0 +1,3501 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ELECTROX — Technology Deserves a Second Life | India Electronics Marketplace</title>
+  <meta name="description" content="ELECTROX is India's premier electronics-only marketplace. Buy and sell verified smartphones, laptops, gaming PCs, consoles, cameras, and audio gear." />
+  <meta name="theme-color" content="#070B14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="ELECTROX — Technology Deserves a Second Life" />
+  <meta property="og:description" content="Discover quality pre-owned & new electronics across India. Sell your old tech safely." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#070B14',
+              900: '#0B1120',
+              850: '#0F172A',
+              800: '#162033',
+              700: '#1E293B',
+            },
+            electric: {
+              500: '#3B82F6',
+              600: '#2563EB',
+              700: '#1D4ED8',
+            },
+            cyanx: {
+              400: '#22D3EE',
+              500: '#06B6D4',
+            }
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'fade-in': 'fadeIn 0.25s ease-out forwards',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(6px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      background-color: #070B14;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(59, 130, 246, 0.16);
+    }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(11, 17, 32, 0.96));
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(59, 130, 246, 0.45);
+      box-shadow: 0 12px 32px -8px rgba(37, 99, 235, 0.22);
+    }
+    .cyber-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+    }
+    /* Custom sleek scrollbars */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070B14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3B82F6;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col pb-20 md:pb-0 selection:bg-electric-600 selection:text-white">
+
+  <!-- PWA Install Banner (Shown when installable or on Android Chrome) -->
+  <div id="pwa-install-banner" class="hidden bg-gradient-to-r from-navy-900 via-electric-700/30 to-navy-900 border-b border-electric-500/30 px-4 py-2.5 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-electric-600 flex items-center justify-center shrink-0 shadow-lg shadow-electric-600/30">
+          <i data-lucide="smartphone" class="w-4 h-4 text-white"></i>
+        </div>
+        <div>
+          <span class="font-semibold text-white">Install ELECTROX App</span>
+          <span class="hidden sm:inline text-slate-300 ml-1.5">— Fast offline-ready Android & Desktop PWA experience.</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="pwa-install-btn" class="px-3 py-1.5 rounded-lg bg-electric-600 hover:bg-electric-500 text-white font-semibold transition text-xs shadow-md shadow-electric-600/30">
+          Install App
+        </button>
+        <button id="pwa-dismiss-btn" aria-label="Dismiss install banner" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/10">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 glass border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Logo -->
+      <a href="#home" data-nav="home" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-electric-500 to-cyanx-500 p-[1px] shadow-lg shadow-electric-600/25 group-hover:scale-105 transition">
+          <div class="w-full h-full bg-navy-950 rounded-[11px] flex items-center justify-center">
+            <svg class="w-5 h-5 text-cyanx-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-lg tracking-tight text-white leading-none">ELECTRO<span class="text-cyanx-400">X</span></span>
+          <span class="text-[10px] font-mono text-slate-400 tracking-wider uppercase hidden sm:block">Tech Marketplace</span>
+        </div>
+      </a>
+
+      <!-- Global Search Bar with Autocomplete -->
+      <div class="relative flex-1 max-w-md mx-2">
+        <div class="relative flex items-center">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 pointer-events-none"></i>
+          <input
+            id="global-search-input"
+            type="search"
+            autocomplete="off"
+            placeholder="Search iPhone, MacBook, RTX, PS5, Sony..."
+            class="w-full bg-navy-900/90 border border-slate-700/80 focus:border-electric-500 focus:ring-2 focus:ring-electric-500/20 rounded-xl pl-10 pr-4 py-2 text-sm text-white placeholder-slate-400 outline-none transition"
+          />
+        </div>
+        <!-- Search Suggestions Dropdown -->
+        <div id="search-suggestions" class="hidden absolute left-0 right-0 top-full mt-2 bg-navy-900 border border-slate-700/90 rounded-xl shadow-2xl overflow-hidden z-50"></div>
+      </div>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+        <button data-nav="home" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition">Home</button>
+        <button data-nav="explore" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition">Explore</button>
+        <button data-nav="categories" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition">Categories</button>
+        <button data-nav="wishlist" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition relative flex items-center gap-1.5">
+          <span>Wishlist</span>
+          <span id="nav-wishlist-count" class="hidden px-1.5 py-0.5 text-[10px] font-mono bg-electric-600/30 text-cyanx-400 border border-electric-500/30 rounded-full">0</span>
+        </button>
+        <button data-nav="messages" class="nav-link px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition relative flex items-center gap-1.5">
+          <span>Messages</span>
+          <span id="nav-unread-count" class="hidden px-1.5 py-0.5 text-[10px] font-mono bg-cyanx-500 text-navy-950 font-bold rounded-full">0</span>
+        </button>
+        <button id="nav-admin-btn" data-nav="admin" class="hidden nav-link px-3 py-2 rounded-lg text-amber-400 hover:bg-amber-500/10 transition flex items-center gap-1">
+          <i data-lucide="shield-alert" class="w-4 h-4"></i>
+          <span>Admin</span>
+        </button>
+      </nav>
+
+      <!-- Right Actions: Profile/Login + Sell CTA -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Auth / Profile Trigger -->
+        <button id="header-auth-btn" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700/80 text-sm font-medium text-slate-200 transition">
+          <i data-lucide="user" class="w-4 h-4 text-cyanx-400"></i>
+          <span id="header-auth-label" class="hidden sm:inline max-w-[110px] truncate">Sign In</span>
+        </button>
+
+        <!-- Primary Sell CTA -->
+        <button data-nav="sell" class="flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl bg-gradient-to-r from-electric-600 to-cyanx-500 hover:from-electric-500 hover:to-cyanx-400 text-white font-semibold text-sm shadow-lg shadow-electric-600/30 transition transform active:scale-95">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i>
+          <span>Sell</span>
+          <span class="hidden xl:inline">Electronics</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Application Container -->
+  <main id="app-root" class="flex-1 w-full">
+    <!-- Rendered dynamically by SPA Router -->
+  </main>
+
+  <!-- Footer (Desktop & Mobile) -->
+  <footer class="bg-navy-900/90 border-t border-slate-800/80 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-2 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-electric-600 flex items-center justify-center">
+              <i data-lucide="zap" class="w-4 h-4 text-white"></i>
+            </div>
+            <span class="font-display font-extrabold text-xl text-white">ELECTRO<span class="text-cyanx-400">X</span></span>
+          </div>
+          <p class="text-cyanx-400 font-medium text-sm">“Technology deserves a second life.”</p>
+          <p class="text-slate-400 text-sm max-w-md leading-relaxed">
+            India’s dedicated electronics-only marketplace. Buy and sell verified smartphones, laptops, gaming rigs, consoles, cameras, and audio equipment with transparent specifications and direct buyer-seller chat.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-2 text-xs text-slate-400 font-mono">
+            <span class="px-2.5 py-1 rounded-md bg-navy-850 border border-slate-800">INR ₹ Currency</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy-850 border border-slate-800">Electronics Only</span>
+            <span class="px-2.5 py-1 rounded-md bg-navy-850 border border-slate-800">Android PWA Ready</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">Marketplace</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><button data-nav="explore" class="hover:text-cyanx-400 transition">Explore All Tech</button></li>
+            <li><button data-nav="categories" class="hover:text-cyanx-400 transition">Browse Categories</button></li>
+            <li><button data-nav="sell" class="hover:text-cyanx-400 transition">Sell Your Device</button></li>
+            <li><button data-nav="wishlist" class="hover:text-cyanx-400 transition">Saved Wishlist</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">Buyer Safety Rules</h4>
+          <ul class="space-y-2 text-xs text-slate-400 leading-relaxed">
+            <li class="flex items-start gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-cyanx-400 shrink-0 mt-0.5"></i> Inspect electronics thoroughly before paying.</li>
+            <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-cyanx-400 shrink-0 mt-0.5"></i> Meet in safe public places (malls, cafes, metro stations).</li>
+            <li class="flex items-start gap-2"><i data-lucide="lock" class="w-4 h-4 text-cyanx-400 shrink-0 mt-0.5"></i> Never share OTPs, UPI PINs, or passwords.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800/80 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 ELECTROX India. All rights reserved. Built for sustainable technology reuse.</p>
+        <div class="flex items-center gap-4">
+          <button id="footer-pwa-trigger" class="text-cyanx-400 hover:underline flex items-center gap-1">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i> Install Mobile App
+          </button>
+          <button data-nav="admin" class="hover:text-slate-300 transition">Moderation Center</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Navigation (Android App Feel) -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 glass border-t border-slate-800/90 px-2 py-1.5">
+    <div class="grid grid-cols-5 items-center text-[11px] font-medium">
+      <button data-nav="home" class="mobile-nav-btn flex flex-col items-center justify-center py-1 text-slate-400 hover:text-white">
+        <i data-lucide="home" class="w-5 h-5 mb-0.5"></i>
+        <span>Home</span>
+      </button>
+      <button data-nav="explore" class="mobile-nav-btn flex flex-col items-center justify-center py-1 text-slate-400 hover:text-white">
+        <i data-lucide="compass" class="w-5 h-5 mb-0.5"></i>
+        <span>Explore</span>
+      </button>
+      <div class="flex justify-center -mt-6">
+        <button data-nav="sell" aria-label="Sell Electronics" class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-electric-600 to-cyanx-500 text-white shadow-lg shadow-electric-600/40 flex flex-col items-center justify-center border-2 border-navy-950 active:scale-95 transition">
+          <i data-lucide="plus" class="w-6 h-6"></i>
+          <span class="text-[9px] font-bold uppercase tracking-wider">Sell</span>
+        </button>
+      </div>
+      <button data-nav="messages" class="mobile-nav-btn relative flex flex-col items-center justify-center py-1 text-slate-400 hover:text-white">
+        <i data-lucide="message-square" class="w-5 h-5 mb-0.5"></i>
+        <span>Messages</span>
+        <span id="mobile-unread-dot" class="hidden absolute top-1 right-4 w-2 h-2 rounded-full bg-cyanx-400"></span>
+      </button>
+      <button data-nav="profile" class="mobile-nav-btn flex flex-col items-center justify-center py-1 text-slate-400 hover:text-white">
+        <i data-lucide="user" class="w-5 h-5 mb-0.5"></i>
+        <span>Profile</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Authentication Modal (Login / Register / Password Reset) -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-navy-900 border border-slate-700/90 rounded-2xl w-full max-w-md overflow-hidden shadow-2xl animate-fade-in">
+      <div class="p-6 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-electric-600/20 border border-electric-500/40 flex items-center justify-center">
+            <i data-lucide="shield" class="w-4 h-4 text-cyanx-400"></i>
+          </div>
+          <div>
+            <h3 id="auth-modal-title" class="font-display font-bold text-lg text-white">Welcome to ELECTROX</h3>
+            <p class="text-xs text-slate-400">Verified electronics marketplace account</p>
+          </div>
+        </div>
+        <button id="close-auth-modal" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/10">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Auth Tabs -->
+      <div class="grid grid-cols-2 bg-navy-950/60 p-1.5 mx-6 mt-5 rounded-xl border border-slate-800">
+        <button id="tab-login" class="py-2 text-xs font-semibold rounded-lg bg-electric-600 text-white transition">Sign In</button>
+        <button id="tab-register" class="py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition">Create Account</button>
+      </div>
+
+      <form id="auth-form" class="p-6 space-y-4">
+        <div id="auth-username-field" class="hidden">
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Full Name / Username *</label>
+          <input id="auth-username" type="text" placeholder="e.g., Aarav Sharma" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+
+        <div id="auth-city-field" class="hidden">
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">City in India *</label>
+          <select id="auth-city" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none">
+            <option value="Mumbai">Mumbai</option>
+            <option value="Bengaluru">Bengaluru</option>
+            <option value="Delhi NCR">Delhi NCR</option>
+            <option value="Pune">Pune</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Kolkata">Kolkata</option>
+            <option value="Ahmedabad">Ahmedabad</option>
+            <option value="Thane">Thane</option>
+            <option value="Jaipur">Jaipur</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Email Address *</label>
+          <input id="auth-email" type="email" required placeholder="you@example.com" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+
+        <div id="auth-password-field">
+          <div class="flex items-center justify-between mb-1.5">
+            <label class="block text-xs font-semibold text-slate-300">Password *</label>
+            <button type="button" id="forgot-password-btn" class="text-xs text-cyanx-400 hover:underline">Forgot password?</button>
+          </div>
+          <input id="auth-password" type="password" required minlength="6" placeholder="Minimum 6 characters" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+
+        <div id="auth-error" class="hidden p-3 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300 text-xs"></div>
+
+        <button type="submit" id="auth-submit-btn" class="w-full py-3 rounded-xl bg-gradient-to-r from-electric-600 to-cyanx-500 hover:from-electric-500 hover:to-cyanx-400 text-white font-semibold text-sm shadow-lg shadow-electric-600/25 transition">
+          Sign In to ELECTROX
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Report Listing / User Modal -->
+  <div id="report-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-navy-900 border border-slate-700 rounded-2xl w-full max-w-md p-6 shadow-2xl animate-fade-in">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-2 text-rose-400">
+          <i data-lucide="flag" class="w-5 h-5"></i>
+          <h3 class="font-display font-bold text-lg text-white">Report Listing / Safety Concern</h3>
+        </div>
+        <button id="close-report-modal" class="p-1.5 rounded-lg text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-400 mb-4">Help keep ELECTROX safe. Reports are reviewed by our moderation team.</p>
+      <form id="report-form" class="space-y-4">
+        <input type="hidden" id="report-target-id" />
+        <input type="hidden" id="report-target-type" value="listing" />
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Reason for Report</label>
+          <select id="report-reason" required class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none">
+            <option value="Suspected Scam / Fake Product">Suspected Scam / Fake Product</option>
+            <option value="Counterfeit / Stolen Electronics">Counterfeit / Stolen Electronics</option>
+            <option value="Misleading Specifications or Photos">Misleading Specifications or Photos</option>
+            <option value="Non-Electronic Item">Non-Electronic Item (Prohibited)</option>
+            <option value="Abusive or Suspicious Seller">Abusive or Suspicious Seller</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Additional Details</label>
+          <textarea id="report-details" rows="3" required placeholder="Describe what looks suspicious or inaccurate..." class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="cancel-report-btn" class="px-4 py-2 rounded-xl bg-navy-850 text-slate-300 text-sm hover:bg-navy-800">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm">Submit Report</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom Confirmation Dialog Modal (Never uses window.confirm) -->
+  <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-navy-900 border border-slate-700 rounded-2xl w-full max-w-sm p-6 shadow-2xl animate-fade-in">
+      <h3 id="confirm-title" class="font-display font-bold text-lg text-white mb-2">Confirm Action</h3>
+      <p id="confirm-message" class="text-sm text-slate-300 mb-6">Are you sure you want to proceed?</p>
+      <div class="flex justify-end gap-2.5">
+        <button id="confirm-cancel-btn" class="px-4 py-2 rounded-xl bg-navy-850 hover:bg-navy-800 text-slate-300 text-sm font-medium">Cancel</button>
+        <button id="confirm-ok-btn" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-20 md:bottom-6 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- PWA Manifest & Service Worker Registration Script -->
+  <script>
+    (function setupPWA() {
+      // Custom SVG App Icon encoded cleanly for Manifest
+      const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#070B14"/><rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#2563EB" stroke-width="16"/><polygon points="276 76 116 284 256 284 236 436 396 228 256 228 276 76" fill="#06B6D4"/></svg>`;
+      const iconUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
+
+      const manifest = {
+        name: 'ELECTROX — Electronics Marketplace',
+        short_name: 'ELECTROX',
+        description: 'Technology deserves a second life. Buy and sell verified electronics in India.',
+        start_url: window.location.href,
+        display: 'standalone',
+        background_color: '#070B14',
+        theme_color: '#070B14',
+        orientation: 'portrait-primary',
+        icons: [
+          { src: iconUrl, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
+          { src: iconUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+        ]
+      };
+
+      const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+      const manifestLink = document.createElement('link');
+      manifestLink.rel = 'manifest';
+      manifestLink.href = URL.createObjectURL(manifestBlob);
+      document.head.appendChild(manifestLink);
+
+      // Register lightweight Service Worker for PWA installability & offline shell
+      if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost')) {
+        const swCode = `
+          const CACHE_NAME = 'electrox-pwa-v1';
+          self.addEventListener('install', (e) => {
+            self.skipWaiting();
+          });
+          self.addEventListener('activate', (e) => {
+            e.waitUntil(clients.claim());
+          });
+          self.addEventListener('fetch', (e) => {
+            if (e.request.method !== 'GET') return;
+            e.respondWith(
+              fetch(e.request).catch(() => caches.match(e.request))
+            );
+          });
+        `;
+        try {
+          const swBlob = new Blob([swCode], { type: 'application/javascript' });
+          navigator.serviceWorker.register(URL.createObjectURL(swBlob)).catch(() => {});
+        } catch (err) {
+          // Safe fallback in sandboxed iframes
+        }
+      }
+
+      // Handle Android Chrome beforeinstallprompt
+      let deferredPrompt = null;
+      const banner = document.getElementById('pwa-install-banner');
+      const installBtn = document.getElementById('pwa-install-btn');
+      const dismissBtn = document.getElementById('pwa-dismiss-btn');
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        if (banner) banner.classList.remove('hidden');
+      });
+
+      if (installBtn) {
+        installBtn.addEventListener('click', async () => {
+          if (deferredPrompt) {
+            deferredPrompt.prompt();
+            await deferredPrompt.userChoice;
+            deferredPrompt = null;
+            banner.classList.add('hidden');
+          } else {
+            window.showToast && window.showToast('To install: Open browser menu (⋮) and tap "Add to Home screen" or "Install App".', 'info');
+          }
+        });
+      }
+
+      if (dismissBtn) {
+        dismissBtn.addEventListener('click', () => banner.classList.add('hidden'));
+      }
+
+      document.getElementById('footer-pwa-trigger')?.addEventListener('click', () => {
+        if (deferredPrompt) {
+          deferredPrompt.prompt();
+        } else {
+          window.showToast && window.showToast('In Chrome on Android or Desktop, tap the browser menu and select "Install ELECTROX".', 'info');
+        }
+      });
+    })();
+  </script>
+
+  <!-- Main Firebase & ELECTROX Application Logic -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import {
+      getAuth,
+      signInAnonymously,
+      signInWithCustomToken,
+      createUserWithEmailAndPassword,
+      signInWithEmailAndPassword,
+      sendPasswordResetEmail,
+      signOut,
+      onAuthStateChanged,
+      updateProfile
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      doc,
+      getDoc,
+      setDoc,
+      addDoc,
+      updateDoc,
+      deleteDoc,
+      onSnapshot,
+      collection,
+      getDocs,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // =========================================================================
+    // 1. FIREBASE INITIALIZATION & ENVIRONMENT CONFIGURATION
+    // =========================================================================
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'electrox-india-marketplace';
+    const firebaseConfig = typeof __firebase_config !== 'undefined'
+      ? JSON.parse(__firebase_config)
+      : {
+          apiKey: "AIzaSyDemoKeyPlaceholder",
+          authDomain: "electrox-marketplace.firebaseapp.com",
+          projectId: "electrox-marketplace",
+          storageBucket: "electrox-marketplace.appspot.com",
+          messagingSenderId: "100000000000",
+          appId: "1:100000000000:web:electrox"
+        };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    // Strict Firestore Collection Path Helpers (Rule 1 Compliant)
+    const publicCol = (name) => collection(db, 'artifacts', appId, 'public', 'data', name);
+    const publicDoc = (name, id) => doc(db, 'artifacts', appId, 'public', 'data', name, id);
+    const userCol = (uid, name) => collection(db, 'artifacts', appId, 'users', uid, name);
+    const userDoc = (uid, name, id) => doc(db, 'artifacts', appId, 'users', uid, name, id);
+
+    // =========================================================================
+    // 2. DOMAIN CONSTANTS & CATEGORIES
+    // =========================================================================
+    const CATEGORIES = [
+      { id: 'Smartphones', label: 'Phones', full: 'Smartphones', icon: 'smartphone', desc: 'Flagships, 5G & foldables' },
+      { id: 'Laptops', label: 'Laptops', full: 'Laptops', icon: 'laptop', desc: 'MacBooks, ultrabooks & workstations' },
+      { id: 'Gaming PCs', label: 'Gaming PCs', full: 'Gaming PCs', icon: 'cpu', desc: 'Custom RTX builds & rigs' },
+      { id: 'Gaming consoles', label: 'Consoles', full: 'Gaming consoles', icon: 'gamepad-2', desc: 'PS5, Xbox Series X, Switch' },
+      { id: 'Tablets', label: 'Tablets', full: 'Tablets', icon: 'tablet', desc: 'iPad Pro, Galaxy Tab & e-readers' },
+      { id: 'Cameras', label: 'Cameras', full: 'Cameras', icon: 'camera', desc: 'Mirrorless, DSLRs & lenses' },
+      { id: 'Headphones and speakers', label: 'Audio', full: 'Headphones and speakers', icon: 'headphones', desc: 'ANC headphones, IEMs & speakers' },
+      { id: 'Smartwatches', label: 'Wearables', full: 'Smartwatches', icon: 'watch', desc: 'Apple Watch, Garmin & fitness' },
+      { id: 'Computer components', label: 'PC Parts', full: 'Computer components', icon: 'hard-drive', desc: 'GPUs, CPUs, monitors & SSDs' },
+      { id: 'Electronic accessories', label: 'Accessories', full: 'Electronic accessories', icon: 'cable', desc: 'GaN chargers, hubs & keyboards' },
+    ];
+
+    const INDIAN_CITIES = [
+      'Mumbai', 'Bengaluru', 'Delhi NCR', 'Pune', 'Hyderabad',
+      'Chennai', 'Kolkata', 'Ahmedabad', 'Thane', 'Jaipur', 'Kochi', 'Chandigarh'
+    ];
+
+    const CONDITIONS = ['New', 'Like New', 'Good', 'Fair'];
+
+    const SAFETY_TIPS = [
+      'Inspect electronics thoroughly before buying (screen, ports, battery health, IMEI/serial).',
+      'Meet in a safe public place (shopping mall, café, or metro station) with a trusted adult.',
+      'Avoid sharing passwords, device passcodes, or bank/UPI OTPs with anyone.',
+      'Never send advance money or token payments to unknown sellers without in-person verification.',
+      'Be careful with suspiciously cheap flagship products—always verify original invoice/box.'
+    ];
+
+    // Initial realistic Indian electronics catalog to bootstrap empty database once
+    const INITIAL_SEED_LISTINGS = [
+      {
+        title: 'Apple iPhone 15 Pro Max (256GB) - Natural Titanium',
+        category: 'Smartphones',
+        brand: 'Apple',
+        model: 'iPhone 15 Pro Max',
+        price: 108500,
+        originalPrice: 159900,
+        condition: 'Like New',
+        description: 'Indian unit purchased from Apple BKC Mumbai. Battery health at 96%. Zero scratches, always used with Spigen case and tempered glass. Includes original box, braided USB-C cable, and GST invoice.',
+        specifications: [
+          { key: 'Storage', value: '256 GB NVMe' },
+          { key: 'Processor', value: 'Apple A17 Pro (3nm)' },
+          { key: 'Display', value: '6.7" Super Retina XDR 120Hz' },
+          { key: 'Battery Health', value: '96%' },
+          { key: 'Warranty', value: '2 Months Apple Care Remaining' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1696446701796-da61225697cc?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-mumbai',
+        sellerName: 'Rohan Kulkarni',
+        sellerLocation: 'Mumbai',
+        status: 'active',
+        featured: true
+      },
+      {
+        title: 'MacBook Pro 14" M3 Pro (18GB RAM / 512GB SSD) Space Black',
+        category: 'Laptops',
+        brand: 'Apple',
+        model: 'MacBook Pro 14 M3 Pro',
+        price: 149000,
+        originalPrice: 199900,
+        condition: 'Like New',
+        description: 'Used gently for iOS development in Indiranagar, Bengaluru. Only 42 battery charge cycles. No dents or keyboard shine. Comes with 70W MagSafe charger and original packaging.',
+        specifications: [
+          { key: 'Chip', value: 'Apple M3 Pro (11-Core CPU, 14-Core GPU)' },
+          { key: 'Memory', value: '18GB Unified Memory' },
+          { key: 'Storage', value: '512GB SSD' },
+          { key: 'Cycle Count', value: '42 Cycles (100% Health)' },
+          { key: 'Display', value: '14.2" Liquid Retina XDR' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-blr',
+        sellerName: 'Ananya Nair',
+        sellerLocation: 'Bengaluru',
+        status: 'active',
+        featured: true
+      },
+      {
+        title: 'Sony PlayStation 5 Disc Edition + 2 DualSense Controllers',
+        category: 'Gaming consoles',
+        brand: 'Sony',
+        model: 'PS5 CFI-1208A',
+        price: 38500,
+        originalPrice: 54990,
+        condition: 'Good',
+        description: 'Official Sony India warranty unit. Includes two white DualSense wireless controllers, HDMI 2.1 cable, power cord, and vertical stand. Clean fan, runs silent.',
+        specifications: [
+          { key: 'Storage', value: '825GB Custom PCIe Gen4 SSD' },
+          { key: 'Edition', value: '4K Blu-ray Disc Edition' },
+          { key: 'Controllers', value: '2x Official DualSense' },
+          { key: 'Output', value: 'Up to 4K 120Hz HDR' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1622297845775-5ff3fef71d13?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-pune',
+        sellerName: 'Vikramaditya Joshi',
+        sellerLocation: 'Pune',
+        status: 'active',
+        featured: true
+      },
+      {
+        title: 'Custom RTX 4070 Ti Gaming & AI Workstation PC (Ryzen 7 7800X3D)',
+        category: 'Gaming PCs',
+        brand: 'NVIDIA / AMD',
+        model: 'Custom Lian Li O11 Build',
+        price: 132000,
+        originalPrice: 185000,
+        condition: 'Like New',
+        description: 'Built 6 months ago at Nehru Place with individual bills for every component. Handles 1440p Ultra gaming and local LLM workloads effortlessly.',
+        specifications: [
+          { key: 'CPU', value: 'AMD Ryzen 7 7800X3D' },
+          { key: 'GPU', value: 'ASUS TUF RTX 4070 Ti 12GB GDDR6X' },
+          { key: 'RAM', value: '32GB (2x16GB) DDR5 6000MHz CL30' },
+          { key: 'Storage', value: '2TB Samsung 990 Pro NVMe' },
+          { key: 'PSU', value: 'Corsair RM850e Gold ATX 3.0' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-delhi',
+        sellerName: 'Kabir Malhotra',
+        sellerLocation: 'Delhi NCR',
+        status: 'active',
+        featured: true
+      },
+      {
+        title: 'Sony WH-1000XM5 Wireless Noise Cancelling Headphones',
+        category: 'Headphones and speakers',
+        brand: 'Sony',
+        model: 'WH-1000XM5',
+        price: 18900,
+        originalPrice: 29990,
+        condition: 'Like New',
+        description: 'Industry-leading ANC headphones in Midnight Blue. Ear cushions are pristine. Includes collapsible carry case, 3.5mm audio cable, and USB charging cable.',
+        specifications: [
+          { key: 'Driver Unit', value: '30mm Carbon Fiber Composite' },
+          { key: 'Battery Life', value: 'Up to 30 Hours with ANC' },
+          { key: 'Codecs', value: 'LDAC, AAC, SBC' },
+          { key: 'Multipoint', value: 'Bluetooth 5.2 Dual Device' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-hyd',
+        sellerName: 'Siddharth Reddy',
+        sellerLocation: 'Hyderabad',
+        status: 'active',
+        featured: false
+      },
+      {
+        title: 'Sony Alpha a7 IV Full-Frame Mirrorless Body + 28-70mm Kit',
+        category: 'Cameras',
+        brand: 'Sony',
+        model: 'ILCE-7M4K',
+        price: 164000,
+        originalPrice: 242990,
+        condition: 'Good',
+        description: 'Shutter count under 11,500. Sensor is spotless. Used primarily for indoor studio product photography. Includes 2 original NP-FZ100 batteries and strap.',
+        specifications: [
+          { key: 'Sensor', value: '33MP Full-Frame Exmor R CMOS' },
+          { key: 'Video', value: '4K 60p 10-bit 4:2:2' },
+          { key: 'Shutter Count', value: '11,420 Actuations' },
+          { key: 'Autofocus', value: '759 Phase-Detection Points' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-mumbai',
+        sellerName: 'Rohan Kulkarni',
+        sellerLocation: 'Mumbai',
+        status: 'active',
+        featured: false
+      },
+      {
+        title: 'Apple Watch Ultra 2 (49mm Titanium) with Alpine Loop',
+        category: 'Smartwatches',
+        brand: 'Apple',
+        model: 'Watch Ultra 2 GPS + Cellular',
+        price: 62500,
+        originalPrice: 89900,
+        condition: 'Like New',
+        description: 'Sapphire crystal display has zero marks. Battery health 99%. Supports Indian eSIM (Jio/Airtel). Includes fast magnetic USB-C charger.',
+        specifications: [
+          { key: 'Case Size', value: '49mm Aerospace Titanium' },
+          { key: 'Brightness', value: '3000 Nits Always-On Retina' },
+          { key: 'Connectivity', value: 'GPS + Cellular (Indian eSIM)' },
+          { key: 'Water Resistance', value: '100m / EN13319 Dive Certified' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-blr',
+        sellerName: 'Ananya Nair',
+        sellerLocation: 'Bengaluru',
+        status: 'active',
+        featured: false
+      },
+      {
+        title: 'Apple iPad Pro 11" M2 (128GB Wi-Fi) + Apple Pencil 2nd Gen',
+        category: 'Tablets',
+        brand: 'Apple',
+        model: 'iPad Pro 11 M2',
+        price: 58000,
+        originalPrice: 93800,
+        condition: 'Good',
+        description: 'Perfect combo for digital artists and students. Includes original Apple Pencil 2nd Gen and magnetic folio cover. FaceID and ProMotion 120Hz work flawlessly.',
+        specifications: [
+          { key: 'Processor', value: 'Apple M2 8-Core CPU' },
+          { key: 'Display', value: '11" Liquid Retina 120Hz ProMotion' },
+          { key: 'Included Accessory', value: 'Apple Pencil (2nd Generation)' },
+          { key: 'Port', value: 'Thunderbolt / USB 4' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=1000&q=80'
+        ],
+        sellerId: 'seed-seller-pune',
+        sellerName: 'Vikramaditya Joshi',
+        sellerLocation: 'Pune',
+        status: 'active',
+        featured: false
+      }
+    ];
+
+    // =========================================================================
+    // 3. CENTRALIZED APPLICATION STATE
+    // =========================================================================
+    const state = {
+      currentUser: null,       // Firebase Auth User
+      userProfile: null,       // Firestore User Document
+      isAnonymousSession: true,
+      route: { name: 'home', params: {} },
+      listings: [],
+      listingsLoaded: false,
+      wishlistIds: new Set(),
+      conversations: [],
+      activeConversationId: null,
+      activeMessages: [],
+      reports: [],
+      allUsers: [],
+      // Explore Filter State
+      filters: {
+        search: '',
+        category: 'All',
+        brand: 'All',
+        minPrice: '',
+        maxPrice: '',
+        condition: 'All',
+        location: 'All',
+        sort: 'newest'
+      },
+      // 7-Step Sell Wizard State
+      sellWizard: {
+        step: 1,
+        editId: null,
+        category: 'Smartphones',
+        title: '',
+        brand: '',
+        model: '',
+        condition: 'Like New',
+        description: '',
+        specifications: [
+          { key: 'Storage / RAM', value: '' },
+          { key: 'Warranty Status', value: '' }
+        ],
+        images: [],
+        price: '',
+        originalPrice: '',
+        sellerLocation: 'Mumbai'
+      }
+    };
+
+    // Unsubscribe handlers
+    let unsubListings = null;
+    let unsubWishlist = null;
+    let unsubConversations = null;
+    let unsubMessages = null;
+    let unsubReports = null;
+    let unsubUsers = null;
+
+    // =========================================================================
+    // 4. UTILITY FUNCTIONS (INR Formatting, Toasts, Confirmations, Escaping)
+    // =========================================================================
+    function formatINR(amount) {
+      const num = Number(amount) || 0;
+      return '₹' + num.toLocaleString('en-IN');
+    }
+
+    function escapeHTML(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function timeAgo(timestamp) {
+      if (!timestamp) return 'Just now';
+      const date = timestamp.toDate ? timestamp.toDate() : new Date(timestamp);
+      const seconds = Math.floor((Date.now() - date.getTime()) / 1000);
+      if (seconds < 60) return 'Just now';
+      const minutes = Math.floor(seconds / 60);
+      if (minutes < 60) return `${minutes}m ago`;
+      const hours = Math.floor(minutes / 60);
+      if (hours < 24) return `${hours}h ago`;
+      const days = Math.floor(hours / 24);
+      if (days < 30) return `${days}d ago`;
+      return date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+
+    window.showToast = function (message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const colors = {
+        success: 'bg-navy-900 border-emerald-500/50 text-emerald-300',
+        error: 'bg-navy-900 border-rose-500/50 text-rose-300',
+        info: 'bg-navy-900 border-cyanx-500/50 text-cyanx-300'
+      };
+      const icons = {
+        success: 'check-circle-2',
+        error: 'alert-circle',
+        info: 'info'
+      };
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl border shadow-2xl backdrop-blur-md text-xs sm:text-sm font-medium animate-fade-in ${colors[type] || colors.info}`;
+      toast.innerHTML = `
+        <i data-lucide="${icons[type] || 'info'}" class="w-4 h-4 shrink-0"></i>
+        <span class="flex-1">${escapeHTML(message)}</span>
+      `;
+      container.appendChild(toast);
+      if (window.lucide) window.lucide.createIcons({ root: toast });
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        toast.style.transition = 'all 0.25s ease';
+        setTimeout(() => toast.remove(), 250);
+      }, 3600);
+    };
+
+    function showConfirm(title, message) {
+      return new Promise((resolve) => {
+        const modal = document.getElementById('confirm-modal');
+        document.getElementById('confirm-title').textContent = title;
+        document.getElementById('confirm-message').textContent = message;
+        modal.classList.remove('hidden');
+
+        const cleanup = (result) => {
+          modal.classList.add('hidden');
+          okBtn.removeEventListener('click', onOk);
+          cancelBtn.removeEventListener('click', onCancel);
+          resolve(result);
+        };
+        const onOk = () => cleanup(true);
+        const onCancel = () => cleanup(false);
+
+        const okBtn = document.getElementById('confirm-ok-btn');
+        const cancelBtn = document.getElementById('confirm-cancel-btn');
+        okBtn.addEventListener('click', onOk);
+        cancelBtn.addEventListener('click', onCancel);
+      });
+    }
+
+    function isAuthenticatedUser() {
+      return state.currentUser && !state.currentUser.isAnonymous;
+    }
+
+    function isAdminUser() {
+      return isAuthenticatedUser() && state.userProfile?.role === 'admin';
+    }
+
+    // Compress uploaded images client-side so Firestore documents stay lightweight & fast
+    function compressImageFile(file, maxWidth = 900, quality = 0.78) {
+      return new Promise((resolve, reject) => {
+        if (!file.type.startsWith('image/')) {
+          return reject(new Error('Only image files (JPG, PNG, WebP) are allowed.'));
+        }
+        if (file.size > 8 * 1024 * 1024) {
+          return reject(new Error('Image exceeds 8MB maximum limit.'));
+        }
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            let width = img.width;
+            let height = img.height;
+            if (width > maxWidth) {
+              height = Math.round((height * maxWidth) / width);
+              width = maxWidth;
+            }
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = () => reject(new Error('Failed to decode image file.'));
+          img.src = e.target.result;
+        };
+        reader.onerror = () => reject(new Error('Failed to read image file.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // =========================================================================
+    // 5. FIREBASE AUTHENTICATION & REAL-TIME FIRESTORE LISTENERS
+    // =========================================================================
+    async function bootstrapDatabaseIfEmpty() {
+      try {
+        const snap = await getDocs(publicCol('listings'));
+        if (snap.empty) {
+          // Seed initial Indian electronics catalog once
+          for (const item of INITIAL_SEED_LISTINGS) {
+            await addDoc(publicCol('listings'), {
+              ...item,
+              createdAt: serverTimestamp()
+            });
+          }
+          // Create corresponding public seller profiles
+          const seedSellers = [
+            { id: 'seed-seller-mumbai', username: 'Rohan Kulkarni', location: 'Mumbai', bio: 'Apple ecosystem enthusiast & photographer from Bandra, Mumbai. All devices kept in mint condition with GST bills.', joinedAt: '2025-08-14T10:00:00Z' },
+            { id: 'seed-seller-blr', username: 'Ananya Nair', location: 'Bengaluru', bio: 'Senior iOS Engineer in Indiranagar. Upgrading work machines every 12 months.', joinedAt: '2025-09-02T10:00:00Z' },
+            { id: 'seed-seller-pune', username: 'Vikramaditya Joshi', location: 'Pune', bio: 'Console gamer & digital illustrator based in Kothrud, Pune.', joinedAt: '2025-10-19T10:00:00Z' },
+            { id: 'seed-seller-delhi', username: 'Kabir Malhotra', location: 'Delhi NCR', bio: 'Custom PC builder & hardware reviewer. Nehru Place verified bills available.', joinedAt: '2025-07-22T10:00:00Z' },
+            { id: 'seed-seller-hyd', username: 'Siddharth Reddy', location: 'Hyderabad', bio: 'Audiophile & tech collector in HITEC City, Hyderabad.', joinedAt: '2025-11-05T10:00:00Z' }
+          ];
+          for (const s of seedSellers) {
+            await setDoc(publicDoc('users', s.id), {
+              username: s.username,
+              location: s.location,
+              bio: s.bio,
+              photoURL: '',
+              joinedAt: s.joinedAt,
+              role: 'user',
+              suspended: false
+            }, { merge: true });
+          }
+        }
+      } catch (err) {
+        console.error('Bootstrap check:', err);
+      }
+    }
+
+    function attachPublicListeners() {
+      if (unsubListings) unsubListings();
+      unsubListings = onSnapshot(
+        publicCol('listings'),
+        (snapshot) => {
+          const items = [];
+          snapshot.forEach((docSnap) => {
+            items.push({ id: docSnap.id, ...docSnap.data() });
+          });
+          // Sort newest first in memory (Rule 2 compliant)
+          items.sort((a, b) => {
+            const ta = a.createdAt?.toMillis ? a.createdAt.toMillis() : (a.createdAt ? new Date(a.createdAt).getTime() : 0);
+            const tb = b.createdAt?.toMillis ? b.createdAt.toMillis() : (b.createdAt ? new Date(b.createdAt).getTime() : 0);
+            return tb - ta;
+          });
+          state.listings = items;
+          state.listingsLoaded = true;
+          renderCurrentRoute();
+        },
+        (err) => {
+          console.error('Listings snapshot error:', err);
+          state.listingsLoaded = true;
+          renderCurrentRoute();
+        }
+      );
+
+      if (unsubUsers) unsubUsers();
+      unsubUsers = onSnapshot(
+        publicCol('users'),
+        (snapshot) => {
+          const users = [];
+          snapshot.forEach((d) => users.push({ id: d.id, ...d.data() }));
+          state.allUsers = users;
+          if (state.route.name === 'admin' || state.route.name === 'seller') {
+            renderCurrentRoute();
+          }
+        },
+        (err) => console.error('Users snapshot error:', err)
+      );
+
+      if (unsubReports) unsubReports();
+      unsubReports = onSnapshot(
+        publicCol('reports'),
+        (snapshot) => {
+          const reps = [];
+          snapshot.forEach((d) => reps.push({ id: d.id, ...d.data() }));
+          reps.sort((a, b) => (b.createdAt?.toMillis?.() || 0) - (a.createdAt?.toMillis?.() || 0));
+          state.reports = reps;
+          if (state.route.name === 'admin') renderCurrentRoute();
+        },
+        (err) => console.error('Reports snapshot error:', err)
+      );
+    }
+
+    function attachUserPrivateListeners(uid) {
+      if (unsubWishlist) unsubWishlist();
+      if (unsubConversations) unsubConversations();
+
+      if (!uid || state.currentUser?.isAnonymous) {
+        state.wishlistIds = new Set();
+        state.conversations = [];
+        updateHeaderBadges();
+        return;
+      }
+
+      // User-specific Wishlist (Strict private user path)
+      unsubWishlist = onSnapshot(
+        userCol(uid, 'wishlist'),
+        (snapshot) => {
+          const ids = new Set();
+          snapshot.forEach((d) => ids.add(d.id));
+          state.wishlistIds = ids;
+          updateHeaderBadges();
+          if (['home', 'explore', 'wishlist', 'product'].includes(state.route.name)) {
+            renderCurrentRoute();
+          }
+        },
+        (err) => console.error('Wishlist snapshot error:', err)
+      );
+
+      // User Conversations (Filtered in JS memory for participant access)
+      unsubConversations = onSnapshot(
+        publicCol('conversations'),
+        (snapshot) => {
+          const convs = [];
+          snapshot.forEach((d) => {
+            const data = d.data();
+            if (Array.isArray(data.participants) && data.participants.includes(uid)) {
+              convs.push({ id: d.id, ...data });
+            }
+          });
+          convs.sort((a, b) => (b.updatedAt?.toMillis?.() || 0) - (a.updatedAt?.toMillis?.() || 0));
+          state.conversations = convs;
+          updateHeaderBadges();
+          if (state.route.name === 'messages') {
+            renderCurrentRoute();
+          }
+        },
+        (err) => console.error('Conversations snapshot error:', err)
+      );
+    }
+
+    function subscribeToConversationMessages(convId) {
+      if (unsubMessages) unsubMessages();
+      state.activeConversationId = convId;
+      state.activeMessages = [];
+      if (!convId) return;
+
+      const msgsCol = collection(db, 'artifacts', appId, 'public', 'data', 'conversations', convId, 'messages');
+      unsubMessages = onSnapshot(
+        msgsCol,
+        (snapshot) => {
+          const msgs = [];
+          snapshot.forEach((d) => msgs.push({ id: d.id, ...d.data() }));
+          msgs.sort((a, b) => (a.createdAt?.toMillis?.() || 0) - (b.createdAt?.toMillis?.() || 0));
+          state.activeMessages = msgs;
+          if (state.route.name === 'messages') {
+            renderMessagesThreadOnly();
+          }
+        },
+        (err) => console.error('Messages listener error:', err)
+      );
+    }
+
+    async function ensureUserProfile(user) {
+      if (!user || user.isAnonymous) {
+        state.userProfile = null;
+        return;
+      }
+      const ref = publicDoc('users', user.uid);
+      const snap = await getDoc(ref);
+      if (snap.exists()) {
+        state.userProfile = { id: snap.id, ...snap.data() };
+      } else {
+        const newProfile = {
+          username: user.displayName || user.email.split('@')[0],
+          email: user.email,
+          photoURL: user.photoURL || '',
+          location: 'Mumbai',
+          bio: 'Verified ELECTROX community member.',
+          joinedAt: new Date().toISOString(),
+          role: 'user',
+          suspended: false
+        };
+        await setDoc(ref, newProfile);
+        state.userProfile = { id: user.uid, ...newProfile };
+      }
+      updateHeaderUI();
+    }
+
+    // Initialize Auth First (Rule 3 Compliant)
+    async function initAuth() {
+      try {
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else if (!auth.currentUser) {
+          await signInAnonymously(auth);
+        }
+      } catch (e) {
+        console.warn('Initial auth fallback:', e.message);
+      }
+
+      onAuthStateChanged(auth, async (user) => {
+        state.currentUser = user;
+        state.isAnonymousSession = !user || user.isAnonymous;
+        if (user && !user.isAnonymous) {
+          await ensureUserProfile(user);
+          if (state.userProfile?.suspended) {
+            window.showToast('Your account is currently suspended by moderation.', 'error');
+          }
+          attachUserPrivateListeners(user.uid);
+        } else {
+          state.userProfile = null;
+          attachUserPrivateListeners(null);
+        }
+        updateHeaderUI();
+        renderCurrentRoute();
+      });
+
+      await bootstrapDatabaseIfEmpty();
+      attachPublicListeners();
+    }
+
+    // =========================================================================
+    // 6. AUTH MODAL HANDLERS (REGISTER, LOGIN, PASSWORD RESET, LOGOUT)
+    // =========================================================================
+    let authMode = 'login'; // 'login' | 'register'
+
+    function openAuthModal(defaultTab = 'login') {
+      authMode = defaultTab;
+      syncAuthModalUI();
+      document.getElementById('auth-error').classList.add('hidden');
+      document.getElementById('auth-modal').classList.remove('hidden');
+    }
+
+    function syncAuthModalUI() {
+      const isReg = authMode === 'register';
+      document.getElementById('auth-modal-title').textContent = isReg ? 'Create ELECTROX Account' : 'Sign In to ELECTROX';
+      document.getElementById('auth-username-field').classList.toggle('hidden', !isReg);
+      document.getElementById('auth-city-field').classList.toggle('hidden', !isReg);
+      document.getElementById('auth-username').required = isReg;
+      document.getElementById('auth-submit-btn').textContent = isReg ? 'Create Verified Account' : 'Sign In to ELECTROX';
+
+      document.getElementById('tab-login').className = !isReg
+        ? 'py-2 text-xs font-semibold rounded-lg bg-electric-600 text-white transition'
+        : 'py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition';
+      document.getElementById('tab-register').className = isReg
+        ? 'py-2 text-xs font-semibold rounded-lg bg-electric-600 text-white transition'
+        : 'py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition';
+    }
+
+    document.getElementById('tab-login').addEventListener('click', () => { authMode = 'login'; syncAuthModalUI(); });
+    document.getElementById('tab-register').addEventListener('click', () => { authMode = 'register'; syncAuthModalUI(); });
+    document.getElementById('close-auth-modal').addEventListener('click', () => document.getElementById('auth-modal').classList.add('hidden'));
+
+    document.getElementById('forgot-password-btn').addEventListener('click', async () => {
+      const email = document.getElementById('auth-email').value.trim();
+      const errBox = document.getElementById('auth-error');
+      if (!email) {
+        errBox.textContent = 'Enter your email address above first to receive a password reset link.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+      try {
+        await sendPasswordResetEmail(auth, email);
+        errBox.classList.add('hidden');
+        window.showToast(`Password reset email sent to ${email}`, 'success');
+      } catch (err) {
+        errBox.textContent = err.message || 'Unable to send reset email.';
+        errBox.classList.remove('hidden');
+      }
+    });
+
+    document.getElementById('auth-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('auth-email').value.trim();
+      const password = document.getElementById('auth-password').value;
+      const username = document.getElementById('auth-username').value.trim();
+      const city = document.getElementById('auth-city').value;
+      const errBox = document.getElementById('auth-error');
+      const submitBtn = document.getElementById('auth-submit-btn');
+
+      errBox.classList.add('hidden');
+      submitBtn.disabled = true;
+      submitBtn.textContent = authMode === 'register' ? 'Creating Account...' : 'Signing In...';
+
+      try {
+        if (authMode === 'register') {
+          if (username.length < 2) throw new Error('Please enter a valid username (min 2 characters).');
+          const cred = await createUserWithEmailAndPassword(auth, email, password);
+          await updateProfile(cred.user, { displayName: username });
+          const profileData = {
+            username,
+            email,
+            photoURL: '',
+            location: city,
+            bio: `Buying and selling verified electronics in ${city}.`,
+            joinedAt: new Date().toISOString(),
+            role: 'user',
+            suspended: false
+          };
+          await setDoc(publicDoc('users', cred.user.uid), profileData);
+          state.userProfile = { id: cred.user.uid, ...profileData };
+          window.showToast(`Welcome to ELECTROX, ${username}!`, 'success');
+        } else {
+          await signInWithEmailAndPassword(auth, email, password);
+          window.showToast('Signed in successfully!', 'success');
+        }
+        document.getElementById('auth-modal').classList.add('hidden');
+        document.getElementById('auth-form').reset();
+      } catch (err) {
+        errBox.textContent = err.message.replace('Firebase: ', '');
+        errBox.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        syncAuthModalUI();
+      }
+    });
+
+    async function handleLogout() {
+      await signOut(auth);
+      await signInAnonymously(auth);
+      window.showToast('You have been signed out.', 'info');
+      navigateTo('home');
+    }
+
+    // =========================================================================
+    // 7. HEADER UI, SEARCH AUTOCOMPLETE & SPA ROUTER
+    // =========================================================================
+    function updateHeaderUI() {
+      const label = document.getElementById('header-auth-label');
+      const adminBtn = document.getElementById('nav-admin-btn');
+      if (isAuthenticatedUser()) {
+        label.textContent = state.userProfile?.username || state.currentUser.email.split('@')[0];
+        adminBtn.classList.toggle('hidden', !isAdminUser());
+      } else {
+        label.textContent = 'Sign In';
+        adminBtn.classList.add('hidden');
+      }
+      updateHeaderBadges();
+    }
+
+    function updateHeaderBadges() {
+      const wishBadge = document.getElementById('nav-wishlist-count');
+      if (wishBadge) {
+        const count = state.wishlistIds.size;
+        wishBadge.textContent = count;
+        wishBadge.classList.toggle('hidden', count === 0);
+      }
+      const unreadCount = state.conversations.filter(
+        (c) => c.unreadBy && c.unreadBy === state.currentUser?.uid
+      ).length;
+      const unreadBadge = document.getElementById('nav-unread-count');
+      const mobileDot = document.getElementById('mobile-unread-dot');
+      if (unreadBadge) {
+        unreadBadge.textContent = unreadCount;
+        unreadBadge.classList.toggle('hidden', unreadCount === 0);
+      }
+      if (mobileDot) {
+        mobileDot.classList.toggle('hidden', unreadCount === 0);
+      }
+    }
+
+    document.getElementById('header-auth-btn').addEventListener('click', () => {
+      if (isAuthenticatedUser()) {
+        navigateTo('profile');
+      } else {
+        openAuthModal('login');
+      }
+    });
+
+    // Global Search & Autocomplete Suggestions
+    const searchInput = document.getElementById('global-search-input');
+    const suggestionsBox = document.getElementById('search-suggestions');
+
+    searchInput.addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      if (!q) {
+        suggestionsBox.classList.add('hidden');
+        return;
+      }
+      const matches = state.listings
+        .filter((item) => item.status === 'active' && (
+          item.title.toLowerCase().includes(q) ||
+          item.brand.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q) ||
+          item.sellerLocation.toLowerCase().includes(q)
+        ))
+        .slice(0, 5);
+
+      if (matches.length === 0) {
+        suggestionsBox.innerHTML = `
+          <div class="p-3.5 text-xs text-slate-400 flex items-center justify-between">
+            <span>No instant matches for "${escapeHTML(e.target.value)}"</span>
+            <button id="search-all-trigger" class="text-cyanx-400 font-semibold hover:underline">Search Explore →</button>
+          </div>
+        `;
+      } else {
+        suggestionsBox.innerHTML = matches.map((m) => `
+          <button data-pick-product="${m.id}" class="w-full text-left px-3.5 py-2.5 hover:bg-navy-800 flex items-center gap-3 border-b border-slate-800/60 last:border-0 transition">
+            <img src="${escapeHTML(m.images?.[0] || '')}" alt="" class="w-10 h-10 rounded-lg object-cover bg-navy-950 shrink-0" />
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-semibold text-white truncate">${escapeHTML(m.title)}</div>
+              <div class="text-[11px] text-slate-400">${escapeHTML(m.category)} • ${escapeHTML(m.sellerLocation)}</div>
+            </div>
+            <div class="text-xs font-mono font-bold text-cyanx-400 shrink-0">${formatINR(m.price)}</div>
+          </button>
+        `).join('') + `
+          <button id="search-all-trigger" class="w-full py-2.5 text-center text-xs font-semibold text-electric-400 hover:bg-navy-850">
+            View all results in Explore →
+          </button>
+        `;
+      }
+      suggestionsBox.classList.remove('hidden');
+
+      suggestionsBox.querySelectorAll('[data-pick-product]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          suggestionsBox.classList.add('hidden');
+          navigateTo('product', { id: btn.dataset.pickProduct });
+        });
+      });
+      document.getElementById('search-all-trigger')?.addEventListener('click', () => {
+        suggestionsBox.classList.add('hidden');
+        state.filters.search = searchInput.value.trim();
+        navigateTo('explore');
+      });
+    });
+
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        suggestionsBox.classList.add('hidden');
+        state.filters.search = searchInput.value.trim();
+        navigateTo('explore');
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!searchInput.contains(e.target) && !suggestionsBox.contains(e.target)) {
+        suggestionsBox.classList.add('hidden');
+      }
+    });
+
+    // Route Navigation Function with Dynamic SEO Title & Hash URL
+    function navigateTo(routeName, params = {}) {
+      // Protected Routes Check
+      const protectedRoutes = ['sell', 'wishlist', 'messages', 'profile'];
+      if (protectedRoutes.includes(routeName) && !isAuthenticatedUser()) {
+        window.showToast('Please sign in or create an account to continue.', 'info');
+        openAuthModal('login');
+        return;
+      }
+      if (routeName === 'sell' && state.userProfile?.suspended) {
+        window.showToast('Suspended accounts cannot create or edit listings.', 'error');
+        return;
+      }
+
+      state.route = { name: routeName, params };
+      const hashStr = params.id ? `#${routeName}/${params.id}` : `#${routeName}`;
+      window.history.replaceState(null, '', hashStr);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      // Update active nav highlighting
+      document.querySelectorAll('[data-nav]').forEach((el) => {
+        const isActive = el.dataset.nav === routeName;
+        if (el.classList.contains('nav-link')) {
+          el.classList.toggle('text-white', isActive);
+          el.classList.toggle('bg-white/10', isActive);
+          el.classList.toggle('text-slate-300', !isActive);
+        }
+        if (el.classList.contains('mobile-nav-btn')) {
+          el.classList.toggle('text-cyanx-400', isActive);
+          el.classList.toggle('text-slate-400', !isActive);
+        }
+      });
+
+      renderCurrentRoute();
+    }
+
+    document.addEventListener('click', (e) => {
+      const navTrigger = e.target.closest('[data-nav]');
+      if (navTrigger) {
+        e.preventDefault();
+        const targetRoute = navTrigger.dataset.nav;
+        if (targetRoute === 'sell' && !navTrigger.dataset.keepEdit) {
+          resetSellWizard();
+        }
+        navigateTo(targetRoute);
+      }
+    });
+
+    // =========================================================================
+    // 8. CORE MARKETPLACE ACTIONS (WISHLIST, MESSAGING, REPORTS, LISTINGS)
+    // =========================================================================
+    async function toggleWishlist(listingId) {
+      if (!isAuthenticatedUser()) {
+        window.showToast('Sign in to save electronics to your Wishlist.', 'info');
+        openAuthModal('login');
+        return;
+      }
+      const uid = state.currentUser.uid;
+      const ref = userDoc(uid, 'wishlist', listingId);
+      try {
+        if (state.wishlistIds.has(listingId)) {
+          await deleteDoc(ref);
+          window.showToast('Removed from your Wishlist.', 'info');
+        } else {
+          await setDoc(ref, { listingId, addedAt: serverTimestamp() });
+          window.showToast('Saved to your Wishlist!', 'success');
+        }
+      } catch (err) {
+        window.showToast('Could not update wishlist: ' + err.message, 'error');
+      }
+    }
+
+    async function startOrOpenConversation(listing) {
+      if (!isAuthenticatedUser()) {
+        window.showToast('Sign in to message the seller directly.', 'info');
+        openAuthModal('login');
+        return;
+      }
+      if (listing.sellerId === state.currentUser.uid) {
+        window.showToast('This is your own listing.', 'info');
+        return;
+      }
+
+      const buyerId = state.currentUser.uid;
+      const buyerName = state.userProfile?.username || state.currentUser.email.split('@')[0];
+      const existing = state.conversations.find(
+        (c) => c.listingId === listing.id && c.participants.includes(buyerId) && c.participants.includes(listing.sellerId)
+      );
+
+      if (existing) {
+        navigateTo('messages', { id: existing.id });
+        return;
+      }
+
+      try {
+        const newConv = await addDoc(publicCol('conversations'), {
+          listingId: listing.id,
+          listingTitle: listing.title,
+          listingPrice: listing.price,
+          listingImage: listing.images?.[0] || '',
+          participants: [buyerId, listing.sellerId],
+          participantNames: {
+            [buyerId]: buyerName,
+            [listing.sellerId]: listing.sellerName || 'Seller'
+          },
+          lastMessage: `Interested in ${listing.title}`,
+          unreadBy: listing.sellerId,
+          updatedAt: serverTimestamp()
+        });
+
+        // Add initial inquiry message
+        const msgsCol = collection(db, 'artifacts', appId, 'public', 'data', 'conversations', newConv.id, 'messages');
+        await addDoc(msgsCol, {
+          senderId: buyerId,
+          senderName: buyerName,
+          text: `Hi ${listing.sellerName || 'there'}, is "${listing.title}" (${formatINR(listing.price)}) still available?`,
+          createdAt: serverTimestamp()
+        });
+
+        navigateTo('messages', { id: newConv.id });
+      } catch (err) {
+        window.showToast('Failed to start conversation: ' + err.message, 'error');
+      }
+    }
+
+    function openReportModal(targetId, targetType = 'listing') {
+      if (!isAuthenticatedUser()) {
+        window.showToast('Sign in to report a listing or user.', 'info');
+        openAuthModal('login');
+        return;
+      }
+      document.getElementById('report-target-id').value = targetId;
+      document.getElementById('report-target-type').value = targetType;
+      document.getElementById('report-details').value = '';
+      document.getElementById('report-modal').classList.remove('hidden');
+    }
+
+    document.getElementById('close-report-modal').addEventListener('click', () => document.getElementById('report-modal').classList.add('hidden'));
+    document.getElementById('cancel-report-btn').addEventListener('click', () => document.getElementById('report-modal').classList.add('hidden'));
+
+    document.getElementById('report-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!isAuthenticatedUser()) return;
+      const targetId = document.getElementById('report-target-id').value;
+      const targetType = document.getElementById('report-target-type').value;
+      const reason = document.getElementById('report-reason').value;
+      const details = document.getElementById('report-details').value.trim();
+
+      try {
+        await addDoc(publicCol('reports'), {
+          targetId,
+          targetType,
+          reason,
+          details,
+          reporterId: state.currentUser.uid,
+          reporterName: state.userProfile?.username || state.currentUser.email,
+          status: 'open',
+          createdAt: serverTimestamp()
+        });
+        document.getElementById('report-modal').classList.add('hidden');
+        window.showToast('Report submitted to ELECTROX Moderation.', 'success');
+      } catch (err) {
+        window.showToast('Failed to submit report: ' + err.message, 'error');
+      }
+    });
+
+    // =========================================================================
+    // 9. REUSABLE UI COMPONENTS (PRODUCT CARD & SKELETONS)
+    // =========================================================================
+    function renderProductCard(item) {
+      const isSaved = state.wishlistIds.has(item.id);
+      const discount = item.originalPrice && item.originalPrice > item.price
+        ? Math.round(((item.originalPrice - item.price) / item.originalPrice) * 100)
+        : 0;
+      const conditionColors = {
+        'New': 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30',
+        'Like New': 'bg-cyanx-500/20 text-cyanx-300 border-cyanx-500/30',
+        'Good': 'bg-electric-500/20 text-blue-300 border-electric-500/30',
+        'Fair': 'bg-amber-500/20 text-amber-300 border-amber-500/30'
+      };
+      const fallbackImg = 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80';
+      const cover = escapeHTML(item.images?.[0] || fallbackImg);
+
+      return `
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col group relative">
+          <!-- Image Area -->
+          <div class="relative aspect-[4/3] bg-navy-950 overflow-hidden cursor-pointer" data-view-product="${item.id}">
+            <img
+              src="${cover}"
+              alt="${escapeHTML(item.title)}"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='${fallbackImg}';"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+
+            <!-- Condition Badge -->
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg text-[11px] font-semibold border backdrop-blur-md ${conditionColors[item.condition] || conditionColors['Good']}">
+              ${escapeHTML(item.condition)}
+            </span>
+
+            ${item.status === 'sold' ? `
+              <div class="absolute inset-0 bg-navy-950/75 backdrop-blur-[2px] flex items-center justify-center">
+                <span class="px-4 py-1.5 rounded-xl bg-rose-600 text-white font-display font-extrabold text-sm tracking-wider uppercase shadow-lg">SOLD</span>
+              </div>
+            ` : ''}
+
+            <!-- Category Pill -->
+            <span class="absolute bottom-3 left-3 px-2 py-0.5 rounded-md bg-navy-950/80 border border-slate-700/80 text-[10px] font-mono text-slate-300">
+              ${escapeHTML(item.category)}
+            </span>
+          </div>
+
+          <!-- Wishlist Heart Button -->
+          <button
+            data-toggle-wishlist="${item.id}"
+            aria-label="Save to wishlist"
+            class="absolute top-3 right-3 w-9 h-9 rounded-xl bg-navy-950/80 hover:bg-navy-900 border border-slate-700/80 backdrop-blur-md flex items-center justify-center transition active:scale-90 ${isSaved ? 'text-rose-500 border-rose-500/40' : 'text-slate-300 hover:text-white'}"
+          >
+            <i data-lucide="heart" class="w-4 h-4 ${isSaved ? 'fill-current' : ''}"></i>
+          </button>
+
+          <!-- Card Body -->
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3 cursor-pointer" data-view-product="${item.id}">
+            <div>
+              <div class="flex items-center gap-1.5 text-[11px] text-slate-400 mb-1">
+                <span class="font-semibold text-cyanx-400">${escapeHTML(item.brand)}</span>
+                <span>•</span>
+                <span class="truncate">${escapeHTML(item.model || item.category)}</span>
+              </div>
+              <h3 class="font-display font-bold text-sm sm:text-[15px] text-white line-clamp-2 group-hover:text-cyanx-400 transition leading-snug">
+                ${escapeHTML(item.title)}
+              </h3>
+            </div>
+
+            <div class="pt-2 border-t border-slate-800/80">
+              <div class="flex items-baseline justify-between gap-2">
+                <div>
+                  <span class="font-mono font-bold text-lg text-white">${formatINR(item.price)}</span>
+                  ${discount > 0 ? `
+                    <span class="text-xs font-mono text-slate-500 line-through ml-1.5">${formatINR(item.originalPrice)}</span>
+                  ` : ''}
+                </div>
+                ${discount > 0 ? `
+                  <span class="text-[11px] font-mono font-semibold text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded">-${discount}%</span>
+                ` : ''}
+              </div>
+
+              <div class="flex items-center justify-between text-[11px] text-slate-400 mt-2">
+                <span class="flex items-center gap-1 truncate">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-electric-500 shrink-0"></i>
+                  ${escapeHTML(item.sellerLocation)}
+                </span>
+                <span class="shrink-0">${timeAgo(item.createdAt)}</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderSkeletonGrid(count = 4) {
+      return `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          ${Array.from({ length: count }).map(() => `
+            <div class="bg-navy-900/70 border border-slate-800 rounded-2xl overflow-hidden animate-pulse">
+              <div class="aspect-[4/3] bg-navy-800"></div>
+              <div class="p-4 space-y-3">
+                <div class="h-3 bg-navy-800 rounded w-1/3"></div>
+                <div class="h-4 bg-navy-800 rounded w-5/6"></div>
+                <div class="h-6 bg-navy-800 rounded w-1/2 mt-4"></div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 10. PAGE VIEWS (HOMEPAGE, EXPLORE, CATEGORIES, PRODUCT DETAIL, SELL, ETC.)
+    // =========================================================================
+
+    // --- VIEW 1: HOMEPAGE ---
+    function renderHomePage() {
+      document.title = 'ELECTROX — Technology Deserves a Second Life | India Electronics Marketplace';
+      const activeListings = state.listings.filter((l) => l.status === 'active');
+      const featured = activeListings.filter((l) => l.featured).slice(0, 4);
+      const displayFeatured = featured.length > 0 ? featured : activeListings.slice(0, 4);
+      const recent = activeListings.slice(0, 8);
+
+      return `
+        <div class="animate-fade-in">
+          <!-- Cinematic Hero Section -->
+          <section class="relative overflow-hidden cyber-grid border-b border-slate-800/80">
+            <div class="absolute -top-32 -left-32 w-96 h-96 bg-electric-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+            <div class="absolute top-20 right-0 w-96 h-96 bg-cyanx-500/15 rounded-full blur-[130px] pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-20 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+              <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-electric-600/15 border border-electric-500/30 text-cyanx-400 text-xs font-mono font-semibold">
+                  <span class="w-2 h-2 rounded-full bg-cyanx-400 animate-ping"></span>
+                  INDIA’S ELECTRONICS-ONLY MARKETPLACE
+                </div>
+
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.1]">
+                  Your Next Tech Upgrade <span class="text-transparent bg-clip-text bg-gradient-to-r from-electric-500 via-cyanx-400 to-blue-400">Starts Here.</span>
+                </h1>
+
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                  Discover quality electronics. Sell your old tech. Find your next favorite device—with verified specs, transparent INR pricing, and zero clutter.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                  <button data-nav="explore" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-electric-600 to-cyanx-500 hover:from-electric-500 hover:to-cyanx-400 text-white font-semibold text-sm sm:text-base shadow-xl shadow-electric-600/30 flex items-center gap-2 transition transform active:scale-95">
+                    <i data-lucide="compass" class="w-5 h-5"></i>
+                    <span>Explore Electronics</span>
+                  </button>
+                  <button data-nav="sell" class="px-6 py-3.5 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 hover:border-cyanx-500/50 text-white font-semibold text-sm sm:text-base flex items-center gap-2 transition">
+                    <i data-lucide="tag" class="w-5 h-5 text-cyanx-400"></i>
+                    <span>Sell Your Device</span>
+                  </button>
+                </div>
+
+                <!-- Trust Metrics Strip -->
+                <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80 max-w-lg">
+                  <div>
+                    <div class="font-mono font-bold text-xl sm:text-2xl text-white">100%</div>
+                    <div class="text-xs text-slate-400">Electronics Focused</div>
+                  </div>
+                  <div>
+                    <div class="font-mono font-bold text-xl sm:text-2xl text-cyanx-400">${activeListings.length}+</div>
+                    <div class="text-xs text-slate-400">Live Tech Listings</div>
+                  </div>
+                  <div>
+                    <div class="font-mono font-bold text-xl sm:text-2xl text-white">0%</div>
+                    <div class="text-xs text-slate-400">Listing Fees</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Animated Showcase Hardware Card -->
+              <div class="lg:col-span-5">
+                <div class="relative animate-float">
+                  <div class="absolute -inset-1 bg-gradient-to-r from-electric-600 to-cyanx-500 rounded-3xl blur opacity-25"></div>
+                  <div class="relative glass rounded-3xl p-5 border border-electric-500/30 shadow-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                      <span class="px-2.5 py-1 rounded-lg bg-cyanx-500/15 text-cyanx-400 font-mono text-[11px] font-semibold">VERIFIED SPEC LISTING</span>
+                      <span class="text-xs font-mono text-slate-400">BENGALURU • IN</span>
+                    </div>
+                    <div class="aspect-[16/10] rounded-2xl overflow-hidden bg-navy-950 mb-4 relative">
+                      <img
+                        src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80"
+                        alt="Flagship Laptop Showcase"
+                        class="w-full h-full object-cover"
+                      />
+                      <div class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-navy-950/90 border border-slate-700 font-mono text-xs text-emerald-400 font-bold">
+                        Save ₹50,900
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <h3 class="font-display font-bold text-white text-base">MacBook Pro 14" M3 Pro</h3>
+                        <p class="text-xs text-slate-400">18GB Unified RAM • 512GB SSD • 42 Cycles</p>
+                      </div>
+                      <div class="text-right">
+                        <div class="font-mono font-extrabold text-lg text-cyanx-400">₹1,49,000</div>
+                        <button data-nav="explore" class="text-[11px] text-electric-400 hover:underline font-semibold">Browse Deals →</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Categories Quick Grid -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-14">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <h2 class="font-display font-bold text-xl sm:text-2xl text-white">Browse by Category</h2>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Curated hardware categories—no furniture, no clutter.</p>
+              </div>
+              <button data-nav="categories" class="text-xs sm:text-sm font-semibold text-cyanx-400 hover:text-cyanx-300 flex items-center gap-1">
+                <span>All 10 Categories</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3.5">
+              ${CATEGORIES.map((cat) => `
+                <button
+                  data-filter-category="${escapeHTML(cat.full)}"
+                  class="glass-card p-4 rounded-2xl text-left flex flex-col justify-between gap-3 group"
+                >
+                  <div class="w-10 h-10 rounded-xl bg-electric-600/15 border border-electric-500/25 group-hover:bg-electric-600 group-hover:border-electric-500 flex items-center justify-center transition">
+                    <i data-lucide="${cat.icon}" class="w-5 h-5 text-cyanx-400 group-hover:text-white transition"></i>
+                  </div>
+                  <div>
+                    <div class="font-display font-bold text-sm text-white group-hover:text-cyanx-400 transition">${escapeHTML(cat.label)}</div>
+                    <div class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">${escapeHTML(cat.desc)}</div>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- Featured Electronics -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-14">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="sparkles" class="w-5 h-5 text-cyanx-400"></i>
+                  <h2 class="font-display font-bold text-xl sm:text-2xl text-white">Featured Tech</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">High-demand devices with complete technical specs.</p>
+              </div>
+              <button data-nav="explore" class="text-xs sm:text-sm font-semibold text-cyanx-400 hover:underline">View All →</button>
+            </div>
+
+            ${!state.listingsLoaded ? renderSkeletonGrid(4) : `
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                ${displayFeatured.map(renderProductCard).join('')}
+              </div>
+            `}
+          </section>
+
+          <!-- Recently Listed -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-14">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <h2 class="font-display font-bold text-xl sm:text-2xl text-white">Recently Listed Across India</h2>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Freshly posted devices from verified sellers.</p>
+              </div>
+              <button data-nav="explore" class="px-4 py-2 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-white transition">
+                Explore Marketplace
+              </button>
+            </div>
+
+            ${!state.listingsLoaded ? renderSkeletonGrid(4) : (
+              recent.length === 0 ? `
+                <div class="glass-card rounded-2xl p-10 text-center">
+                  <p class="text-slate-300 font-semibold">No active listings yet.</p>
+                  <button data-nav="sell" class="mt-4 px-5 py-2.5 rounded-xl bg-electric-600 text-white text-sm font-semibold">Be the First to Sell</button>
+                </div>
+              ` : `
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  ${recent.map(renderProductCard).join('')}
+                </div>
+              `
+            )}
+          </section>
+
+          <!-- Why ELECTROX Section -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-16">
+            <div class="glass rounded-3xl p-6 sm:p-10 border border-electric-500/20">
+              <div class="max-w-2xl mb-8">
+                <span class="text-xs font-mono text-cyanx-400 uppercase tracking-wider">Built for Tech Enthusiasts</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">Why Buy & Sell on ELECTROX?</h2>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                ${[
+                  { icon: 'cpu', title: 'Electronics-Only', desc: '100% focused on phones, laptops, PCs, gaming, and audio gear.' },
+                  { icon: 'file-spreadsheet', title: 'Detailed Specs', desc: 'Structured hardware specifications, battery health & warranty info.' },
+                  { icon: 'user-check', title: 'Seller Profiles', desc: 'Transparent seller history, city location, and active/sold track record.' },
+                  { icon: 'shield-alert', title: 'Active Moderation', desc: 'Dedicated reporting tools, safety guidelines, and fraud review.' },
+                  { icon: 'smartphone', title: 'Mobile-First PWA', desc: 'Installable Android app experience optimized for fast browsing.' }
+                ].map((f) => `
+                  <div class="bg-navy-950/70 border border-slate-800 rounded-2xl p-4 space-y-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-electric-600/20 text-cyanx-400 flex items-center justify-center">
+                      <i data-lucide="${f.icon}" class="w-4 h-4"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-sm text-white">${f.title}</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">${f.desc}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // --- VIEW 2: EXPLORE & ADVANCED SEARCH/FILTERS ---
+    function renderExplorePage() {
+      document.title = 'Explore Electronics — ELECTROX India';
+      const f = state.filters;
+      const activeListings = state.listings.filter((l) => l.status === 'active');
+
+      // Extract distinct brands dynamically from database
+      const brands = ['All', ...new Set(activeListings.map((l) => l.brand).filter(Boolean))];
+
+      // Apply all filters
+      let results = activeListings.filter((item) => {
+        if (f.category !== 'All' && item.category !== f.category) return false;
+        if (f.brand !== 'All' && item.brand !== f.brand) return false;
+        if (f.condition !== 'All' && item.condition !== f.condition) return false;
+        if (f.location !== 'All' && item.sellerLocation !== f.location) return false;
+        if (f.minPrice !== '' && Number(item.price) < Number(f.minPrice)) return false;
+        if (f.maxPrice !== '' && Number(item.price) > Number(f.maxPrice)) return false;
+        if (f.search) {
+          const q = f.search.toLowerCase();
+          const match =
+            item.title.toLowerCase().includes(q) ||
+            item.brand.toLowerCase().includes(q) ||
+            (item.model || '').toLowerCase().includes(q) ||
+            item.category.toLowerCase().includes(q) ||
+            item.description.toLowerCase().includes(q) ||
+            item.sellerLocation.toLowerCase().includes(q);
+          if (!match) return false;
+        }
+        return true;
+      });
+
+      // Apply sorting
+      if (f.sort === 'price-asc') {
+        results.sort((a, b) => Number(a.price) - Number(b.price));
+      } else if (f.sort === 'price-desc') {
+        results.sort((a, b) => Number(b.price) - Number(a.price));
+      }
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 animate-fade-in">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-white">Explore Electronics</h1>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">Showing <span class="text-cyanx-400 font-mono font-bold">${results.length}</span> verified listings across India</p>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <label class="text-xs text-slate-400">Sort by:</label>
+              <select id="filter-sort" class="bg-navy-900 border border-slate-700 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white outline-none focus:border-electric-500">
+                <option value="newest" ${f.sort === 'newest' ? 'selected' : ''}>Newest First</option>
+                <option value="price-asc" ${f.sort === 'price-asc' ? 'selected' : ''}>Price: Low to High (₹)</option>
+                <option value="price-desc" ${f.sort === 'price-desc' ? 'selected' : ''}>Price: High to Low (₹)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Filters Sidebar -->
+            <aside class="lg:col-span-3 space-y-4">
+              <div class="glass rounded-2xl p-5 space-y-4">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                  <span class="font-display font-bold text-sm text-white flex items-center gap-2">
+                    <i data-lucide="sliders-horizontal" class="w-4 h-4 text-cyanx-400"></i>
+                    Filters
+                  </span>
+                  <button id="clear-filters-btn" class="text-xs text-cyanx-400 hover:underline font-medium">Clear All</button>
+                </div>
+
+                <!-- Keyword Filter -->
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Keyword</label>
+                  <input id="filter-search" type="text" value="${escapeHTML(f.search)}" placeholder="Model, spec, keyword..." class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-electric-500" />
+                </div>
+
+                <!-- Category Filter -->
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Category</label>
+                  <select id="filter-category" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-electric-500">
+                    <option value="All">All Categories</option>
+                    ${CATEGORIES.map((c) => `<option value="${escapeHTML(c.full)}" ${f.category === c.full ? 'selected' : ''}>${escapeHTML(c.full)}</option>`).join('')}
+                  </select>
+                </div>
+
+                <!-- Brand Filter -->
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Brand</label>
+                  <select id="filter-brand" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-electric-500">
+                    ${brands.map((b) => `<option value="${escapeHTML(b)}" ${f.brand === b ? 'selected' : ''}>${escapeHTML(b)}</option>`).join('')}
+                  </select>
+                </div>
+
+                <!-- Price Range INR -->
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Price Range (₹ INR)</label>
+                  <div class="grid grid-cols-2 gap-2">
+                    <input id="filter-min-price" type="number" min="0" value="${escapeHTML(f.minPrice)}" placeholder="Min ₹" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-2.5 py-2 text-xs font-mono text-white outline-none focus:border-electric-500" />
+                    <input id="filter-max-price" type="number" min="0" value="${escapeHTML(f.maxPrice)}" placeholder="Max ₹" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-2.5 py-2 text-xs font-mono text-white outline-none focus:border-electric-500" />
+                  </div>
+                </div>
+
+                <!-- Condition Filter -->
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Condition</label>
+                  <select id="filter-condition" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-electric-500">
+                    <option value="All">Any Condition</option>
+                    ${CONDITIONS.map((c) => `<option value="${c}" ${f.condition === c ? 'selected' : ''}>${c}</option>`).join('')}
+                  </select>
+                </div>
+
+                <!-- Location Filter -->
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">City / Location</label>
+                  <select id="filter-location" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white outline-none focus:border-electric-500">
+                    <option value="All">All India</option>
+                    ${INDIAN_CITIES.map((city) => `<option value="${city}" ${f.location === city ? 'selected' : ''}>${city}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Results Grid -->
+            <div class="lg:col-span-9">
+              ${results.length === 0 ? `
+                <div class="glass-card rounded-3xl p-12 text-center space-y-4">
+                  <div class="w-14 h-14 rounded-2xl bg-navy-800 border border-slate-700 flex items-center justify-center mx-auto text-slate-400">
+                    <i data-lucide="search-x" class="w-7 h-7"></i>
+                  </div>
+                  <h3 class="font-display font-bold text-xl text-white">No Matching Electronics Found</h3>
+                  <p class="text-sm text-slate-400 max-w-md mx-auto">Try adjusting your price range, switching cities, or clearing active filters to see all available hardware.</p>
+                  <button id="empty-reset-filters" class="px-5 py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white text-sm font-semibold transition">
+                    Reset All Filters
+                  </button>
+                </div>
+              ` : `
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
+                  ${results.map(renderProductCard).join('')}
+                </div>
+              `}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // --- VIEW 3: CATEGORIES DIRECTORY ---
+    function renderCategoriesPage() {
+      document.title = 'Electronics Categories — ELECTROX India';
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 animate-fade-in">
+          <div class="max-w-2xl mb-8">
+            <span class="text-xs font-mono text-cyanx-400 uppercase tracking-wider">Hardware Directory</span>
+            <h1 class="font-display font-extrabold text-3xl text-white mt-1">All Electronics Categories</h1>
+            <p class="text-sm text-slate-400 mt-2">Select a category to filter verified listings across India.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            ${CATEGORIES.map((cat) => {
+              const count = state.listings.filter((l) => l.status === 'active' && l.category === cat.full).length;
+              return `
+                <button data-filter-category="${escapeHTML(cat.full)}" class="glass-card p-6 rounded-2xl text-left flex items-start gap-4 group">
+                  <div class="w-12 h-12 rounded-2xl bg-electric-600/15 border border-electric-500/30 group-hover:bg-electric-600 flex items-center justify-center shrink-0 transition">
+                    <i data-lucide="${cat.icon}" class="w-6 h-6 text-cyanx-400 group-hover:text-white transition"></i>
+                  </div>
+                  <div class="flex-1">
+                    <div class="flex items-center justify-between">
+                      <h3 class="font-display font-bold text-lg text-white group-hover:text-cyanx-400 transition">${escapeHTML(cat.full)}</h3>
+                      <span class="px-2 py-0.5 rounded-full bg-navy-850 border border-slate-700 font-mono text-xs text-cyanx-400">${count}</span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">${escapeHTML(cat.desc)}</p>
+                  </div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // --- VIEW 4: DYNAMIC PRODUCT DETAIL PAGE ---
+    let selectedGalleryIndex = 0;
+
+    function renderProductDetailPage() {
+      const product = state.listings.find((l) => l.id === state.route.params.id);
+      if (!product) {
+        return `
+          <div class="max-w-3xl mx-auto px-4 py-16 text-center space-y-4">
+            <h2 class="font-display font-bold text-2xl text-white">Listing Not Found</h2>
+            <p class="text-sm text-slate-400">This electronic item may have been removed or the link is invalid.</p>
+            <button data-nav="explore" class="px-5 py-2.5 rounded-xl bg-electric-600 text-white text-sm font-semibold">Back to Explore</button>
+          </div>
+        `;
+      }
+
+      document.title = `${product.title} (${formatINR(product.price)}) — ELECTROX`;
+      const images = product.images?.length ? product.images : ['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80'];
+      if (selectedGalleryIndex >= images.length) selectedGalleryIndex = 0;
+
+      const isSaved = state.wishlistIds.has(product.id);
+      const isOwner = isAuthenticatedUser() && state.currentUser.uid === product.sellerId;
+      const discount = product.originalPrice && product.originalPrice > product.price
+        ? Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)
+        : 0;
+
+      const similar = state.listings
+        .filter((l) => l.id !== product.id && l.status === 'active' && l.category === product.category)
+        .slice(0, 4);
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 animate-fade-in">
+          <!-- Breadcrumb -->
+          <div class="flex items-center gap-2 text-xs text-slate-400 mb-6 flex-wrap">
+            <button data-nav="home" class="hover:text-white">Home</button>
+            <span>/</span>
+            <button data-filter-category="${escapeHTML(product.category)}" class="hover:text-cyanx-400">${escapeHTML(product.category)}</button>
+            <span>/</span>
+            <span class="text-slate-300 truncate max-w-xs">${escapeHTML(product.title)}</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Left: Multi-Image Gallery & Specs -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="glass rounded-3xl overflow-hidden p-3 sm:p-4">
+                <div class="aspect-[16/11] rounded-2xl overflow-hidden bg-navy-950 relative">
+                  <img id="pd-main-image" src="${escapeHTML(images[selectedGalleryIndex])}" alt="${escapeHTML(product.title)}" class="w-full h-full object-contain bg-navy-950" />
+                  ${product.status === 'sold' ? `
+                    <div class="absolute inset-0 bg-navy-950/75 flex items-center justify-center">
+                      <span class="px-6 py-2 rounded-2xl bg-rose-600 text-white font-display font-extrabold text-xl tracking-widest">MARKED AS SOLD</span>
+                    </div>
+                  ` : ''}
+                </div>
+
+                ${images.length > 1 ? `
+                  <div class="flex items-center gap-2.5 mt-3 overflow-x-auto pb-1 no-scrollbar">
+                    ${images.map((img, idx) => `
+                      <button data-gallery-idx="${idx}" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden border-2 shrink-0 transition ${idx === selectedGalleryIndex ? 'border-cyanx-400 scale-105' : 'border-slate-800 opacity-65 hover:opacity-100'}">
+                        <img src="${escapeHTML(img)}" alt="" class="w-full h-full object-cover" />
+                      </button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+              </div>
+
+              <!-- Technical Specifications Table -->
+              <div class="glass rounded-3xl p-6">
+                <h2 class="font-display font-bold text-lg text-white flex items-center gap-2 mb-4">
+                  <i data-lucide="cpu" class="w-5 h-5 text-cyanx-400"></i>
+                  Technical Specifications
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="bg-navy-950/70 border border-slate-800/90 rounded-xl p-3">
+                    <div class="text-[11px] text-slate-400 uppercase font-mono">Brand</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">${escapeHTML(product.brand)}</div>
+                  </div>
+                  <div class="bg-navy-950/70 border border-slate-800/90 rounded-xl p-3">
+                    <div class="text-[11px] text-slate-400 uppercase font-mono">Model</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">${escapeHTML(product.model || 'Standard')}</div>
+                  </div>
+                  ${(product.specifications || []).filter((s) => s.key && s.value).map((spec) => `
+                    <div class="bg-navy-950/70 border border-slate-800/90 rounded-xl p-3">
+                      <div class="text-[11px] text-slate-400 uppercase font-mono">${escapeHTML(spec.key)}</div>
+                      <div class="text-sm font-semibold text-white mt-0.5">${escapeHTML(spec.value)}</div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Seller Description -->
+              <div class="glass rounded-3xl p-6">
+                <h2 class="font-display font-bold text-lg text-white mb-3">Condition & Description</h2>
+                <p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line">${escapeHTML(product.description)}</p>
+              </div>
+            </div>
+
+            <!-- Right: Price, Actions, Seller Card & Safety Tips -->
+            <div class="lg:col-span-5 space-y-5">
+              <div class="glass rounded-3xl p-6 space-y-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-lg bg-cyanx-500/15 border border-cyanx-500/30 text-cyanx-300 text-xs font-semibold">
+                    Condition: ${escapeHTML(product.condition)}
+                  </span>
+                  <span class="text-xs text-slate-400">Listed ${timeAgo(product.createdAt)}</span>
+                </div>
+
+                <h1 class="font-display font-extrabold text-xl sm:text-2xl text-white leading-snug">
+                  ${escapeHTML(product.title)}
+                </h1>
+
+                <div class="p-4 rounded-2xl bg-navy-950/90 border border-slate-800">
+                  <div class="flex items-baseline gap-3">
+                    <span class="font-mono font-extrabold text-3xl text-white">${formatINR(product.price)}</span>
+                    ${discount > 0 ? `
+                      <span class="font-mono text-sm text-slate-500 line-through">${formatINR(product.originalPrice)}</span>
+                      <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-mono text-xs font-bold">${discount}% OFF</span>
+                    ` : ''}
+                  </div>
+                  <div class="flex items-center gap-2 text-xs text-slate-400 mt-2">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-electric-500"></i>
+                    <span>Item Location: <strong class="text-slate-200">${escapeHTML(product.sellerLocation)}, India</strong></span>
+                  </div>
+                </div>
+
+                <!-- Primary Action Buttons -->
+                ${isOwner ? `
+                  <div class="space-y-2.5">
+                    <div class="p-3 rounded-xl bg-electric-600/15 border border-electric-500/30 text-xs text-cyanx-300 font-medium">
+                      You are the owner of this listing.
+                    </div>
+                    <div class="grid grid-cols-2 gap-2.5">
+                      <button data-edit-listing="${product.id}" class="py-3 px-4 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition">
+                        <i data-lucide="edit-3" class="w-4 h-4"></i> Edit Listing
+                      </button>
+                      ${product.status !== 'sold' ? `
+                        <button data-mark-sold="${product.id}" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition">
+                          <i data-lucide="check-circle" class="w-4 h-4"></i> Mark Sold
+                        </button>
+                      ` : `
+                        <button data-delete-listing="${product.id}" class="py-3 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition">
+                          <i data-lucide="trash-2" class="w-4 h-4"></i> Delete
+                        </button>
+                      `}
+                    </div>
+                  </div>
+                ` : `
+                  <div class="space-y-3">
+                    <button
+                      id="pd-contact-seller"
+                      ${product.status === 'sold' ? 'disabled' : ''}
+                      class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-electric-600 to-cyanx-500 hover:from-electric-500 hover:to-cyanx-400 disabled:opacity-50 text-white font-semibold text-sm sm:text-base shadow-lg shadow-electric-600/30 flex items-center justify-center gap-2 transition"
+                    >
+                      <i data-lucide="message-square" class="w-5 h-5"></i>
+                      <span>${product.status === 'sold' ? 'Item Sold' : 'Contact Seller'}</span>
+                    </button>
+
+                    <div class="grid grid-cols-2 gap-2.5">
+                      <button data-toggle-wishlist="${product.id}" class="py-2.5 px-4 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs sm:text-sm font-semibold text-white flex items-center justify-center gap-2 transition">
+                        <i data-lucide="heart" class="w-4 h-4 ${isSaved ? 'text-rose-500 fill-current' : 'text-slate-300'}"></i>
+                        <span>${isSaved ? 'Saved' : 'Wishlist'}</span>
+                      </button>
+                      <button id="pd-report-btn" class="py-2.5 px-4 rounded-xl bg-navy-850 hover:bg-rose-500/10 border border-slate-700 hover:border-rose-500/40 text-xs sm:text-sm font-semibold text-slate-300 hover:text-rose-300 flex items-center justify-center gap-2 transition">
+                        <i data-lucide="flag" class="w-4 h-4"></i>
+                        <span>Report</span>
+                      </button>
+                    </div>
+                  </div>
+                `}
+              </div>
+
+              <!-- Seller Profile Card -->
+              <div class="glass rounded-3xl p-5">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-electric-600 to-cyanx-500 flex items-center justify-center font-display font-extrabold text-lg text-white">
+                      ${escapeHTML((product.sellerName || 'S')[0].toUpperCase())}
+                    </div>
+                    <div>
+                      <div class="font-display font-bold text-base text-white">${escapeHTML(product.sellerName || 'Verified Seller')}</div>
+                      <div class="text-xs text-slate-400 flex items-center gap-1.5 mt-0.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyanx-400"></i>
+                        <span>${escapeHTML(product.sellerLocation)}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <button data-view-seller="${escapeHTML(product.sellerId)}" class="px-3.5 py-2 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-cyanx-400 transition">
+                    View Profile
+                  </button>
+                </div>
+              </div>
+
+              <!-- Mandatory Electronics Safety Tips Box -->
+              <div class="rounded-3xl p-5 bg-amber-500/5 border border-amber-500/25 space-y-3">
+                <div class="flex items-center gap-2 text-amber-400 font-display font-bold text-sm">
+                  <i data-lucide="shield-alert" class="w-5 h-5"></i>
+                  <span>Buyer Safety Checklist</span>
+                </div>
+                <ul class="space-y-2 text-xs text-slate-300 leading-relaxed">
+                  ${SAFETY_TIPS.map((tip) => `
+                    <li class="flex items-start gap-2">
+                      <span class="w-1.5 h-1.5 rounded-full bg-amber-400 mt-1.5 shrink-0"></span>
+                      <span>${escapeHTML(tip)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Similar Electronics -->
+          ${similar.length > 0 ? `
+            <section class="mt-14 pt-10 border-t border-slate-800/80">
+              <h2 class="font-display font-bold text-xl text-white mb-5">Similar in ${escapeHTML(product.category)}</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                ${similar.map(renderProductCard).join('')}
+              </div>
+            </section>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    // --- VIEW 5: 7-STEP SELL ELECTRONICS WIZARD ---
+    function resetSellWizard() {
+      state.sellWizard = {
+        step: 1,
+        editId: null,
+        category: 'Smartphones',
+        title: '',
+        brand: '',
+        model: '',
+        condition: 'Like New',
+        description: '',
+        specifications: [
+          { key: 'Storage / RAM', value: '' },
+          { key: 'Warranty / Bill', value: '' }
+        ],
+        images: [],
+        price: '',
+        originalPrice: '',
+        sellerLocation: state.userProfile?.location || 'Mumbai'
+      };
+    }
+
+    function renderSellWizardPage() {
+      const w = state.sellWizard;
+      document.title = w.editId ? 'Edit Listing — ELECTROX' : 'Sell Your Electronics (7-Step Wizard) — ELECTROX';
+      const steps = [
+        'Category', 'Details', 'Specs', 'Photos', 'Price & City', 'Preview', 'Publish'
+      ];
+
+      return `
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8 animate-fade-in">
+          <div class="mb-6">
+            <span class="text-xs font-mono text-cyanx-400 uppercase tracking-wider">${w.editId ? 'Edit Hardware Listing' : 'Sell Electronics'}</span>
+            <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">
+              ${w.editId ? 'Update Your Device Listing' : 'List Your Tech in 7 Easy Steps'}
+            </h1>
+          </div>
+
+          <!-- 7-Step Progress Bar -->
+          <div class="glass rounded-2xl p-4 mb-6">
+            <div class="grid grid-cols-7 gap-1.5">
+              ${steps.map((label, idx) => {
+                const stepNum = idx + 1;
+                const active = stepNum === w.step;
+                const done = stepNum < w.step;
+                return `
+                  <div class="flex flex-col items-center text-center">
+                    <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center text-xs font-mono font-bold transition ${
+                      active ? 'bg-electric-600 text-white ring-4 ring-electric-600/25' :
+                      done ? 'bg-cyanx-500 text-navy-950' : 'bg-navy-850 text-slate-500 border border-slate-700'
+                    }">
+                      ${done ? '✓' : stepNum}
+                    </div>
+                    <span class="text-[10px] mt-1.5 hidden sm:block ${active ? 'text-white font-semibold' : 'text-slate-400'}">${label}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <!-- Step Content Container -->
+          <div class="glass rounded-3xl p-6 sm:p-8 space-y-6">
+            ${w.step === 1 ? `
+              <div>
+                <h2 class="font-display font-bold text-xl text-white mb-1">Step 1: Select Electronics Category</h2>
+                <p class="text-xs text-slate-400 mb-5">Only genuine electronic devices and computer hardware are permitted on ELECTROX.</p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                  ${CATEGORIES.map((cat) => `
+                    <button type="button" data-wizard-cat="${escapeHTML(cat.full)}" class="p-4 rounded-2xl border text-left transition flex flex-col gap-2 ${
+                      w.category === cat.full
+                        ? 'bg-electric-600/20 border-electric-500 text-white shadow-lg shadow-electric-600/15'
+                        : 'bg-navy-950/70 border-slate-800 text-slate-300 hover:border-slate-600'
+                    }">
+                      <i data-lucide="${cat.icon}" class="w-5 h-5 ${w.category === cat.full ? 'text-cyanx-400' : 'text-slate-400'}"></i>
+                      <span class="font-display font-bold text-sm">${escapeHTML(cat.full)}</span>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+
+            ${w.step === 2 ? `
+              <div class="space-y-4">
+                <div>
+                  <h2 class="font-display font-bold text-xl text-white mb-1">Step 2: Product Identity & Condition</h2>
+                  <p class="text-xs text-slate-400">Provide accurate model information so buyers can find your listing.</p>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Listing Title *</label>
+                  <input id="wiz-title" type="text" value="${escapeHTML(w.title)}" placeholder="e.g., Apple iPhone 15 Pro 256GB Natural Titanium" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm text-white outline-none" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Brand *</label>
+                    <input id="wiz-brand" type="text" value="${escapeHTML(w.brand)}" placeholder="e.g., Apple, Sony, ASUS, Dell" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm text-white outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Model Number / Name *</label>
+                    <input id="wiz-model" type="text" value="${escapeHTML(w.model)}" placeholder="e.g., A2848 / ROG Zephyrus G14" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm text-white outline-none" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Physical & Functional Condition *</label>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                    ${CONDITIONS.map((cond) => `
+                      <button type="button" data-wizard-cond="${cond}" class="py-2.5 px-3 rounded-xl border text-xs font-semibold transition ${
+                        w.condition === cond
+                          ? 'bg-cyanx-500/20 border-cyanx-400 text-cyanx-300'
+                          : 'bg-navy-950 border-slate-800 text-slate-400 hover:text-white'
+                      }">
+                        ${cond}
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Detailed Description *</label>
+                  <textarea id="wiz-desc" rows="4" placeholder="Mention purchase date, box/invoice availability, battery health, any cosmetic marks, and included accessories..." class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm text-white outline-none">${escapeHTML(w.description)}</textarea>
+                </div>
+              </div>
+            ` : ''}
+
+            ${w.step === 3 ? `
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <h2 class="font-display font-bold text-xl text-white mb-1">Step 3: Technical Specifications</h2>
+                    <p class="text-xs text-slate-400">Add hardware specs (RAM, Storage, GPU, Battery Cycles, Warranty).</p>
+                  </div>
+                  <button type="button" id="wiz-add-spec" class="px-3 py-1.5 rounded-xl bg-electric-600/20 border border-electric-500/40 text-cyanx-400 text-xs font-semibold flex items-center gap-1 hover:bg-electric-600/30">
+                    <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add Spec
+                  </button>
+                </div>
+
+                <div id="wiz-specs-list" class="space-y-2.5">
+                  ${w.specifications.map((spec, idx) => `
+                    <div class="grid grid-cols-12 gap-2 items-center">
+                      <input data-spec-key="${idx}" type="text" value="${escapeHTML(spec.key)}" placeholder="Spec (e.g. Processor)" class="col-span-5 bg-navy-950 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-white outline-none" />
+                      <input data-spec-val="${idx}" type="text" value="${escapeHTML(spec.value)}" placeholder="Value (e.g. Snapdragon 8 Gen 3)" class="col-span-6 bg-navy-950 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-white outline-none" />
+                      <button type="button" data-remove-spec="${idx}" class="col-span-1 p-2 text-slate-400 hover:text-rose-400 flex justify-center">
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                      </button>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+
+            ${w.step === 4 ? `
+              <div class="space-y-5">
+                <div>
+                  <h2 class="font-display font-bold text-xl text-white mb-1">Step 4: Upload Product Photos</h2>
+                  <p class="text-xs text-slate-400">Upload up to 5 clear photos of your actual device (JPG, PNG, WebP). Images are automatically optimized.</p>
+                </div>
+
+                <!-- Drag & Drop / File Upload Box -->
+                <label for="wiz-file-input" class="block border-2 border-dashed border-slate-700 hover:border-cyanx-400 rounded-2xl p-8 text-center cursor-pointer bg-navy-950/60 transition">
+                  <div class="w-12 h-12 rounded-2xl bg-electric-600/20 text-cyanx-400 flex items-center justify-center mx-auto mb-3">
+                    <i data-lucide="upload-cloud" class="w-6 h-6"></i>
+                  </div>
+                  <div class="text-sm font-semibold text-white">Tap or Drop Photos Here</div>
+                  <div class="text-xs text-slate-400 mt-1">Supports multiple images up to 8MB each</div>
+                  <input id="wiz-file-input" type="file" accept="image/*" multiple class="hidden" />
+                </label>
+
+                <!-- Optional Image URL Input -->
+                <div class="flex gap-2">
+                  <input id="wiz-img-url" type="url" placeholder="Or paste a direct image URL (https://...)" class="flex-1 bg-navy-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-white outline-none" />
+                  <button type="button" id="wiz-add-url-btn" class="px-4 py-2.5 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-cyanx-400">Add URL</button>
+                </div>
+
+                <!-- Uploaded Previews -->
+                ${w.images.length > 0 ? `
+                  <div class="grid grid-cols-3 sm:grid-cols-5 gap-3">
+                    ${w.images.map((img, idx) => `
+                      <div class="relative aspect-square rounded-xl overflow-hidden border border-slate-700 bg-navy-950 group">
+                        <img src="${escapeHTML(img)}" alt="" class="w-full h-full object-cover" />
+                        <button type="button" data-remove-img="${idx}" class="absolute top-1.5 right-1.5 w-6 h-6 rounded-lg bg-rose-600 text-white flex items-center justify-center shadow">
+                          <i data-lucide="x" class="w-3.5 h-3.5"></i>
+                        </button>
+                        ${idx === 0 ? `<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-navy-950/90 text-[9px] font-mono text-cyanx-400">COVER</span>` : ''}
+                      </div>
+                    `).join('')}
+                  </div>
+                ` : ''}
+              </div>
+            ` : ''}
+
+            ${w.step === 5 ? `
+              <div class="space-y-4">
+                <div>
+                  <h2 class="font-display font-bold text-xl text-white mb-1">Step 5: Set Price (INR ₹) & City</h2>
+                  <p class="text-xs text-slate-400">Competitive pricing helps your electronics sell faster.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Selling Price (₹ INR) *</label>
+                    <input id="wiz-price" type="number" min="100" value="${escapeHTML(w.price)}" placeholder="e.g., 45000" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm font-mono text-white outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Original MRP / Purchase Price (Optional ₹)</label>
+                    <input id="wiz-orig-price" type="number" min="0" value="${escapeHTML(w.originalPrice)}" placeholder="e.g., 69900" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm font-mono text-white outline-none" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Pickup / Inspection City *</label>
+                  <select id="wiz-location" class="w-full bg-navy-950 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-3 text-sm text-white outline-none">
+                    ${INDIAN_CITIES.map((city) => `<option value="${city}" ${w.sellerLocation === city ? 'selected' : ''}>${city}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+            ` : ''}
+
+            ${w.step === 6 ? `
+              <div class="space-y-5">
+                <div>
+                  <h2 class="font-display font-bold text-xl text-white mb-1">Step 6: Preview Your Listing</h2>
+                  <p class="text-xs text-slate-400">Review how buyers across India will see your device before publishing.</p>
+                </div>
+
+                <div class="bg-navy-950/90 border border-slate-800 rounded-2xl p-5 space-y-4">
+                  <div class="flex flex-col sm:flex-row gap-4">
+                    <img src="${escapeHTML(w.images[0] || '')}" alt="" class="w-full sm:w-44 h-36 rounded-xl object-cover bg-navy-900 shrink-0" />
+                    <div class="space-y-1.5 flex-1">
+                      <div class="flex items-center gap-2 text-xs">
+                        <span class="px-2 py-0.5 rounded bg-electric-600/20 text-cyanx-400 font-mono">${escapeHTML(w.category)}</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300">${escapeHTML(w.condition)}</span>
+                      </div>
+                      <h3 class="font-display font-bold text-lg text-white">${escapeHTML(w.title)}</h3>
+                      <div class="font-mono font-extrabold text-2xl text-cyanx-400">${formatINR(w.price)}</div>
+                      <div class="text-xs text-slate-400">${escapeHTML(w.brand)} • ${escapeHTML(w.model)} • ${escapeHTML(w.sellerLocation)}</div>
+                    </div>
+                  </div>
+                  <p class="text-xs text-slate-300 border-t border-slate-800 pt-3">${escapeHTML(w.description)}</p>
+                  <div class="flex flex-wrap gap-2">
+                    ${w.specifications.filter((s) => s.key && s.value).map((s) => `
+                      <span class="px-2.5 py-1 rounded-lg bg-navy-900 border border-slate-800 text-[11px] text-slate-300">
+                        <strong class="text-cyanx-400">${escapeHTML(s.key)}:</strong> ${escapeHTML(s.value)}
+                      </span>
+                    `).join('')}
+                  </div>
+                </div>
+              </div>
+            ` : ''}
+
+            ${w.step === 7 ? `
+              <div class="text-center py-6 space-y-4">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-electric-600 to-cyanx-500 text-white flex items-center justify-center mx-auto shadow-xl shadow-electric-600/30">
+                  <i data-lucide="rocket" class="w-8 h-8"></i>
+                </div>
+                <h2 class="font-display font-extrabold text-2xl text-white">Step 7: Ready to Publish Live!</h2>
+                <p class="text-sm text-slate-400 max-w-md mx-auto">
+                  Your listing <strong class="text-white">${escapeHTML(w.title)}</strong> will be published immediately to the ELECTROX marketplace database.
+                </p>
+                <button type="button" id="wiz-publish-btn" class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-electric-600 to-cyanx-500 hover:from-electric-500 hover:to-cyanx-400 text-white font-bold text-sm sm:text-base shadow-xl shadow-electric-600/30 transition">
+                  ${w.editId ? 'Save & Update Listing' : 'Publish Listing Now'}
+                </button>
+              </div>
+            ` : ''}
+
+            <!-- Wizard Navigation Controls -->
+            <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+              ${w.step > 1 ? `
+                <button type="button" id="wiz-prev-btn" class="px-5 py-2.5 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-sm font-semibold text-slate-200 transition">
+                  ← Previous
+                </button>
+              ` : '<div></div>'}
+
+              ${w.step < 7 ? `
+                <button type="button" id="wiz-next-btn" class="px-6 py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white text-sm font-semibold transition">
+                  Next Step →
+                </button>
+              ` : ''}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // --- VIEW 6: WISHLIST PAGE ---
+    function renderWishlistPage() {
+      document.title = 'My Saved Wishlist — ELECTROX';
+      const savedItems = state.listings.filter((l) => state.wishlistIds.has(l.id));
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 animate-fade-in">
+          <div class="flex items-center justify-between mb-6">
+            <div>
+              <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-white">Saved Wishlist</h1>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">${savedItems.length} electronics saved in your account</p>
+            </div>
+            <button data-nav="explore" class="px-4 py-2 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-cyanx-400">
+              Discover More
+            </button>
+          </div>
+
+          ${savedItems.length === 0 ? `
+            <div class="glass-card rounded-3xl p-12 text-center space-y-4">
+              <div class="w-14 h-14 rounded-2xl bg-navy-800 border border-slate-700 flex items-center justify-center mx-auto text-rose-400">
+                <i data-lucide="heart" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Your Wishlist is Empty</h3>
+              <p class="text-sm text-slate-400 max-w-md mx-auto">Tap the heart icon on any smartphone, laptop, console, or camera to save it here for quick comparison.</p>
+              <button data-nav="explore" class="px-5 py-2.5 rounded-xl bg-electric-600 text-white text-sm font-semibold">Browse Electronics</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${savedItems.map(renderProductCard).join('')}
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    // --- VIEW 7: REAL-TIME BUYER-SELLER MESSAGING ---
+    function renderMessagesPage() {
+      document.title = 'Messages — ELECTROX';
+      const uid = state.currentUser?.uid;
+      if (state.route.params.id && state.activeConversationId !== state.route.params.id) {
+        subscribeToConversationMessages(state.route.params.id);
+      } else if (!state.activeConversationId && state.conversations.length > 0) {
+        subscribeToConversationMessages(state.conversations[0].id);
+      }
+
+      const activeConv = state.conversations.find((c) => c.id === state.activeConversationId);
+
+      // Clear unread indicator when opening active conversation
+      if (activeConv && activeConv.unreadBy === uid) {
+        updateDoc(publicDoc('conversations', activeConv.id), { unreadBy: '' }).catch(() => {});
+      }
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 animate-fade-in">
+          <div class="mb-4">
+            <h1 class="font-display font-extrabold text-2xl text-white">Buyer–Seller Messages</h1>
+            <p class="text-xs text-slate-400">Direct real-time chat linked to specific product listings.</p>
+          </div>
+
+          <div class="glass rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 min-h-[540px] border border-slate-800">
+            <!-- Conversations List -->
+            <div class="md:col-span-4 border-b md:border-b-0 md:border-r border-slate-800 flex flex-col bg-navy-950/50">
+              <div class="p-4 border-b border-slate-800 font-display font-bold text-sm text-white">
+                Conversations (${state.conversations.length})
+              </div>
+              <div class="flex-1 overflow-y-auto divide-y divide-slate-800/70 max-h-[260px] md:max-h-[480px]">
+                ${state.conversations.length === 0 ? `
+                  <div class="p-8 text-center text-xs text-slate-400 space-y-2">
+                    <p>No conversations yet.</p>
+                    <p>Open any product listing and click <strong>Contact Seller</strong> to start chatting.</p>
+                  </div>
+                ` : state.conversations.map((conv) => {
+                  const otherId = conv.participants.find((p) => p !== uid) || uid;
+                  const otherName = conv.participantNames?.[otherId] || 'ELECTROX User';
+                  const isSelected = conv.id === state.activeConversationId;
+                  const isUnread = conv.unreadBy === uid;
+                  return `
+                    <button data-select-conv="${conv.id}" class="w-full text-left p-3.5 flex items-center gap-3 transition ${isSelected ? 'bg-electric-600/15 border-l-2 border-cyanx-400' : 'hover:bg-navy-900'}">
+                      <img src="${escapeHTML(conv.listingImage || '')}" alt="" class="w-11 h-11 rounded-xl object-cover bg-navy-900 shrink-0" />
+                      <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between gap-1">
+                          <span class="font-semibold text-xs text-white truncate">${escapeHTML(otherName)}</span>
+                          ${isUnread ? `<span class="w-2 h-2 rounded-full bg-cyanx-400 shrink-0"></span>` : ''}
+                        </div>
+                        <div class="text-[11px] text-cyanx-400 truncate">${escapeHTML(conv.listingTitle)}</div>
+                        <div class="text-[11px] text-slate-400 truncate mt-0.5">${escapeHTML(conv.lastMessage || '')}</div>
+                      </div>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <!-- Active Chat Thread -->
+            <div class="md:col-span-8 flex flex-col bg-navy-900/40">
+              ${!activeConv ? `
+                <div class="flex-1 flex flex-col items-center justify-center p-8 text-center text-slate-400 space-y-3">
+                  <i data-lucide="message-square" class="w-10 h-10 text-slate-600"></i>
+                  <p class="text-sm">Select a conversation to view messages.</p>
+                </div>
+              ` : `
+                <!-- Chat Product Context Header -->
+                <div class="p-3.5 border-b border-slate-800 bg-navy-950/70 flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <img src="${escapeHTML(activeConv.listingImage || '')}" alt="" class="w-10 h-10 rounded-lg object-cover shrink-0" />
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-white truncate">${escapeHTML(activeConv.listingTitle)}</div>
+                      <div class="text-xs font-mono text-cyanx-400">${formatINR(activeConv.listingPrice)}</div>
+                    </div>
+                  </div>
+                  <button data-view-product="${activeConv.listingId}" class="px-3 py-1.5 rounded-lg bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-slate-200 shrink-0">
+                    View Item
+                  </button>
+                </div>
+
+                <!-- Messages Feed -->
+                <div id="chat-messages-feed" class="flex-1 p-4 space-y-3 overflow-y-auto max-h-[340px]">
+                  ${renderMessagesListHTML()}
+                </div>
+
+                <!-- Send Message Input -->
+                <form id="chat-send-form" class="p-3.5 border-t border-slate-800 bg-navy-950/70 flex items-center gap-2.5">
+                  <input id="chat-message-input" type="text" required autocomplete="off" placeholder="Write a message about condition, inspection, or meetup..." class="flex-1 bg-navy-900 border border-slate-700 focus:border-electric-500 rounded-xl px-4 py-2.5 text-sm text-white outline-none" />
+                  <button type="submit" class="px-4 py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white font-semibold text-sm flex items-center gap-1.5 transition">
+                    <span>Send</span>
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                  </button>
+                </form>
+              `}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMessagesListHTML() {
+      const uid = state.currentUser?.uid;
+      if (state.activeMessages.length === 0) {
+        return `<div class="text-center text-xs text-slate-500 py-8">Start the conversation below. Never share OTPs or advance payments.</div>`;
+      }
+      return state.activeMessages.map((m) => {
+        const mine = m.senderId === uid;
+        return `
+          <div class="flex flex-col ${mine ? 'items-end' : 'items-start'}">
+            <div class="max-w-[80%] px-4 py-2.5 rounded-2xl text-xs sm:text-sm ${
+              mine
+                ? 'bg-electric-600 text-white rounded-br-sm'
+                : 'bg-navy-850 border border-slate-700 text-slate-100 rounded-bl-sm'
+            }">
+              ${escapeHTML(m.text)}
+            </div>
+            <span class="text-[10px] text-slate-500 mt-1 px-1">${escapeHTML(m.senderName || '')} • ${timeAgo(m.createdAt)}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderMessagesThreadOnly() {
+      const feed = document.getElementById('chat-messages-feed');
+      if (feed) {
+        feed.innerHTML = renderMessagesListHTML();
+        feed.scrollTop = feed.scrollHeight;
+      }
+    }
+
+    // --- VIEW 8: USER PROFILE, SETTINGS & MY LISTINGS ---
+    function renderProfilePage() {
+      document.title = 'My Profile & Listings — ELECTROX';
+      const uid = state.currentUser?.uid;
+      const p = state.userProfile || {};
+      const myListings = state.listings.filter((l) => l.sellerId === uid);
+
+      return `
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 animate-fade-in space-y-8">
+          <!-- Profile Header & Account Settings Form -->
+          <div class="glass rounded-3xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-4 flex flex-col items-center text-center border-b lg:border-b-0 lg:border-r border-slate-800 pb-6 lg:pb-0 lg:pr-6">
+              <div class="w-20 h-20 rounded-3xl bg-gradient-to-tr from-electric-600 to-cyanx-500 flex items-center justify-center font-display font-extrabold text-3xl text-white shadow-xl mb-3">
+                ${escapeHTML((p.username || 'U')[0].toUpperCase())}
+              </div>
+              <h1 class="font-display font-bold text-xl text-white">${escapeHTML(p.username || 'User')}</h1>
+              <p class="text-xs text-slate-400 mt-0.5">${escapeHTML(state.currentUser?.email || '')}</p>
+              <div class="flex items-center gap-2 mt-3">
+                <span class="px-2.5 py-1 rounded-lg bg-navy-850 border border-slate-700 text-xs text-cyanx-400">${escapeHTML(p.location || 'India')}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-navy-850 border border-slate-700 text-xs font-mono text-slate-300 uppercase">${escapeHTML(p.role || 'user')}</span>
+              </div>
+
+              <div class="w-full pt-6 mt-6 border-t border-slate-800 space-y-2.5">
+                <button id="toggle-admin-role-btn" class="w-full py-2.5 px-4 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-semibold transition">
+                  ${p.role === 'admin' ? 'Switch to Standard User Role' : 'Enable Moderator / Admin Role'}
+                </button>
+                <button id="profile-logout-btn" class="w-full py-2.5 px-4 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/30 text-rose-300 text-xs font-semibold flex items-center justify-center gap-2 transition">
+                  <i data-lucide="log-out" class="w-4 h-4"></i> Sign Out
+                </button>
+              </div>
+            </div>
+
+            <!-- Edit Account Settings -->
+            <form id="profile-settings-form" class="lg:col-span-8 space-y-4">
+              <h2 class="font-display font-bold text-lg text-white">Account Settings</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Display Username</label>
+                  <input id="prof-username" type="text" required value="${escapeHTML(p.username || '')}" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none focus:border-electric-500" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Primary City</label>
+                  <select id="prof-location" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none focus:border-electric-500">
+                    ${INDIAN_CITIES.map((c) => `<option value="${c}" ${p.location === c ? 'selected' : ''}>${c}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Seller Bio / Description</label>
+                <textarea id="prof-bio" rows="3" class="w-full bg-navy-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none focus:border-electric-500">${escapeHTML(p.bio || '')}</textarea>
+              </div>
+              <div class="flex justify-end">
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-electric-600 hover:bg-electric-500 text-white text-sm font-semibold transition">
+                  Save Profile Changes
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Manage Own Listings -->
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div>
+                <h2 class="font-display font-bold text-xl text-white">My Electronics Listings (${myListings.length})</h2>
+                <p class="text-xs text-slate-400">Edit specifications, mark devices as sold, or delete listings.</p>
+              </div>
+              <button data-nav="sell" class="px-4 py-2 rounded-xl bg-electric-600 hover:bg-electric-500 text-white text-xs font-semibold flex items-center gap-1.5">
+                <i data-lucide="plus" class="w-4 h-4"></i> New Listing
+              </button>
+            </div>
+
+            ${myListings.length === 0 ? `
+              <div class="glass-card rounded-2xl p-10 text-center space-y-3">
+                <p class="text-sm text-slate-300">You haven’t listed any electronics yet.</p>
+                <button data-nav="sell" class="px-5 py-2.5 rounded-xl bg-electric-600 text-white text-xs font-semibold">Sell Your First Device</button>
+              </div>
+            ` : `
+              <div class="space-y-3">
+                ${myListings.map((item) => `
+                  <div class="glass-card rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-center gap-3.5 min-w-0 cursor-pointer" data-view-product="${item.id}">
+                      <img src="${escapeHTML(item.images?.[0] || '')}" alt="" class="w-16 h-16 rounded-xl object-cover bg-navy-950 shrink-0" />
+                      <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                          <span class="px-2 py-0.5 rounded text-[10px] font-mono uppercase ${
+                            item.status === 'active' ? 'bg-emerald-500/20 text-emerald-300' :
+                            item.status === 'sold' ? 'bg-rose-500/20 text-rose-300' : 'bg-amber-500/20 text-amber-300'
+                          }">${escapeHTML(item.status)}</span>
+                          <span class="text-xs text-slate-400">${escapeHTML(item.category)}</span>
+                        </div>
+                        <h3 class="font-display font-bold text-sm sm:text-base text-white truncate mt-0.5">${escapeHTML(item.title)}</h3>
+                        <div class="font-mono font-bold text-sm text-cyanx-400">${formatINR(item.price)}</div>
+                      </div>
+                    </div>
+
+                    <div class="flex items-center gap-2 shrink-0">
+                      <button data-edit-listing="${item.id}" class="px-3 py-2 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-white">Edit</button>
+                      ${item.status === 'active' ? `
+                        <button data-mark-sold="${item.id}" class="px-3 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-xs font-semibold text-emerald-300">Mark Sold</button>
+                      ` : ''}
+                      <button data-delete-listing="${item.id}" class="px-3 py-2 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 border border-rose-500/40 text-xs font-semibold text-rose-300">Delete</button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    // --- VIEW 9: PUBLIC SELLER PROFILE PAGE ---
+    function renderSellerProfilePage() {
+      const sellerId = state.route.params.id;
+      const sellerDoc = state.allUsers.find((u) => u.id === sellerId);
+      const sellerListings = state.listings.filter((l) => l.sellerId === sellerId);
+      const active = sellerListings.filter((l) => l.status === 'active');
+      const sold = sellerListings.filter((l) => l.status === 'sold');
+      const name = sellerDoc?.username || sellerListings[0]?.sellerName || 'ELECTROX Seller';
+      const location = sellerDoc?.location || sellerListings[0]?.sellerLocation || 'India';
+      const joined = sellerDoc?.joinedAt ? new Date(sellerDoc.joinedAt).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' }) : '2025';
+
+      document.title = `${name} — Seller Profile | ELECTROX`;
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 animate-fade-in space-y-8">
+          <div class="glass rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-gradient-to-br from-electric-600 to-cyanx-500 flex items-center justify-center font-display font-extrabold text-2xl sm:text-3xl text-white shrink-0">
+                ${escapeHTML(name[0].toUpperCase())}
+              </div>
+              <div>
+                <h1 class="font-display font-extrabold text-2xl text-white">${escapeHTML(name)}</h1>
+                <div class="flex flex-wrap items-center gap-3 text-xs text-slate-400 mt-1">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyanx-400"></i> ${escapeHTML(location)}</span>
+                  <span>•</span>
+                  <span>Member since ${joined}</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-2 max-w-xl">${escapeHTML(sellerDoc?.bio || 'Verified electronics seller on ELECTROX.')}</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 shrink-0">
+              <div class="bg-navy-950/80 border border-slate-800 rounded-2xl px-4 py-3 text-center">
+                <div class="font-mono font-bold text-xl text-cyanx-400">${active.length}</div>
+                <div class="text-[11px] text-slate-400">Active</div>
+              </div>
+              <div class="bg-navy-950/80 border border-slate-800 rounded-2xl px-4 py-3 text-center">
+                <div class="font-mono font-bold text-xl text-emerald-400">${sold.length}</div>
+                <div class="text-[11px] text-slate-400">Sold</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="font-display font-bold text-xl text-white mb-5">Active Listings by ${escapeHTML(name)}</h2>
+            ${active.length === 0 ? `
+              <div class="glass-card rounded-2xl p-8 text-center text-sm text-slate-400">No active electronics listed right now.</div>
+            ` : `
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                ${active.map(renderProductCard).join('')}
+              </div>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    // --- VIEW 10: ADMIN & MODERATION DASHBOARD ---
+    function renderAdminPage() {
+      document.title = 'Moderation & Admin Center — ELECTROX';
+      if (!isAdminUser()) {
+        return `
+          <div class="max-w-xl mx-auto px-4 py-16 text-center space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center mx-auto">
+              <i data-lucide="lock" class="w-7 h-7"></i>
+            </div>
+            <h1 class="font-display font-bold text-2xl text-white">Restricted Moderator Access</h1>
+            <p class="text-sm text-slate-400">Only authorized ELECTROX moderators can access the moderation dashboard. You can enable the Moderator Role inside your Profile settings to test moderation controls.</p>
+            <button data-nav="profile" class="px-5 py-2.5 rounded-xl bg-electric-600 text-white text-sm font-semibold">Go to Profile Settings</button>
+          </div>
+        `;
+      }
+
+      const totalUsers = state.allUsers.length;
+      const totalListings = state.listings.length;
+      const activeListings = state.listings.filter((l) => l.status === 'active').length;
+      const pendingListings = state.listings.filter((l) => l.status === 'pending_review').length;
+      const soldListings = state.listings.filter((l) => l.status === 'sold').length;
+      const openReports = state.reports.filter((r) => r.status === 'open').length;
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 animate-fade-in space-y-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-mono text-amber-400 uppercase tracking-wider">ELECTROX Trust & Safety</span>
+              <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">Admin Moderation Dashboard</h1>
+            </div>
+          </div>
+
+          <!-- Real Database Metrics -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
+            ${[
+              { label: 'Total Users', val: totalUsers, color: 'text-white' },
+              { label: 'Total Listings', val: totalListings, color: 'text-cyanx-400' },
+              { label: 'Active', val: activeListings, color: 'text-emerald-400' },
+              { label: 'Pending Review', val: pendingListings, color: 'text-amber-400' },
+              { label: 'Sold', val: soldListings, color: 'text-blue-400' },
+              { label: 'Open Reports', val: openReports, color: 'text-rose-400' }
+            ].map((stat) => `
+              <div class="glass-card rounded-2xl p-4">
+                <div class="text-xs text-slate-400">${stat.label}</div>
+                <div class="font-mono font-extrabold text-2xl ${stat.color} mt-1">${stat.val}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <!-- Reported Listings Queue -->
+          <div class="glass rounded-3xl p-6 space-y-4">
+            <h2 class="font-display font-bold text-lg text-white flex items-center gap-2">
+              <i data-lucide="flag" class="w-5 h-5 text-rose-400"></i>
+              User Safety Reports (${state.reports.length})
+            </h2>
+            ${state.reports.length === 0 ? `
+              <p class="text-xs text-slate-400">No reports submitted yet.</p>
+            ` : `
+              <div class="space-y-3">
+                ${state.reports.map((rep) => `
+                  <div class="bg-navy-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="space-y-1">
+                      <div class="flex items-center gap-2">
+                        <span class="px-2 py-0.5 rounded text-[10px] font-mono uppercase ${rep.status === 'open' ? 'bg-rose-500/20 text-rose-300' : 'bg-emerald-500/20 text-emerald-300'}">${escapeHTML(rep.status)}</span>
+                        <span class="text-xs font-bold text-white">${escapeHTML(rep.reason)}</span>
+                      </div>
+                      <p class="text-xs text-slate-300">${escapeHTML(rep.details)}</p>
+                      <div class="text-[11px] text-slate-500">Target ID: ${escapeHTML(rep.targetId)} • Reported by ${escapeHTML(rep.reporterName || 'User')}</div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                      <button data-view-product="${escapeHTML(rep.targetId)}" class="px-3 py-1.5 rounded-lg bg-navy-850 text-xs text-cyanx-400 border border-slate-700">Inspect</button>
+                      ${rep.status === 'open' ? `
+                        <button data-resolve-report="${rep.id}" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white">Mark Resolved</button>
+                      ` : ''}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            `}
+          </div>
+
+          <!-- All Listings Moderation Table -->
+          <div class="glass rounded-3xl p-6 space-y-4">
+            <h2 class="font-display font-bold text-lg text-white">Marketplace Listings Moderation</h2>
+            <div class="space-y-2.5">
+              ${state.listings.map((item) => `
+                <div class="bg-navy-950/75 border border-slate-800 rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-2">
+                      <span class="px-2 py-0.5 rounded text-[10px] font-mono uppercase bg-navy-800 text-cyanx-400">${escapeHTML(item.status)}</span>
+                      <span class="text-xs font-bold text-white truncate">${escapeHTML(item.title)}</span>
+                    </div>
+                    <div class="text-[11px] text-slate-400 mt-0.5">${formatINR(item.price)} • Seller: ${escapeHTML(item.sellerName)} (${escapeHTML(item.sellerLocation)})</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <button data-admin-status="${item.id}:active" class="px-2.5 py-1.5 rounded-lg bg-emerald-600/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold">Approve</button>
+                    <button data-admin-status="${item.id}:rejected" class="px-2.5 py-1.5 rounded-lg bg-amber-600/20 text-amber-300 border border-amber-500/30 text-xs font-semibold">Reject</button>
+                    <button data-delete-listing="${item.id}" class="px-2.5 py-1.5 rounded-lg bg-rose-600/20 text-rose-300 border border-rose-500/30 text-xs font-semibold">Remove</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- User Management -->
+          <div class="glass rounded-3xl p-6 space-y-4">
+            <h2 class="font-display font-bold text-lg text-white">Registered Users (${state.allUsers.length})</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${state.allUsers.map((u) => `
+                <div class="bg-navy-950/80 border border-slate-800 rounded-2xl p-4 flex items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-sm font-bold text-white truncate">${escapeHTML(u.username || 'User')}</div>
+                    <div class="text-xs text-slate-400 truncate">${escapeHTML(u.location || 'India')} • <span class="uppercase font-mono text-[10px]">${escapeHTML(u.role || 'user')}</span></div>
+                  </div>
+                  ${u.id !== state.currentUser?.uid ? `
+                    <button data-toggle-suspend="${u.id}:${u.suspended ? '0' : '1'}" class="px-3 py-1.5 rounded-lg text-xs font-semibold ${
+                      u.suspended ? 'bg-emerald-600/20 text-emerald-300 border border-emerald-500/30' : 'bg-rose-600/20 text-rose-300 border border-rose-500/30'
+                    }">
+                      ${u.suspended ? 'Unsuspend' : 'Suspend'}
+                    </button>
+                  ` : '<span class="text-[11px] font-mono text-cyanx-400">You</span>'}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 11. RENDER DISPATCHER & DYNAMIC EVENT BINDING
+    // =========================================================================
+    function renderCurrentRoute() {
+      const root = document.getElementById('app-root');
+      if (!root) return;
+
+      switch (state.route.name) {
+        case 'explore':
+          root.innerHTML = renderExplorePage();
+          break;
+        case 'categories':
+          root.innerHTML = renderCategoriesPage();
+          break;
+        case 'product':
+          root.innerHTML = renderProductDetailPage();
+          break;
+        case 'sell':
+          root.innerHTML = renderSellWizardPage();
+          break;
+        case 'wishlist':
+          root.innerHTML = renderWishlistPage();
+          break;
+        case 'messages':
+          root.innerHTML = renderMessagesPage();
+          break;
+        case 'profile':
+          root.innerHTML = renderProfilePage();
+          break;
+        case 'seller':
+          root.innerHTML = renderSellerProfilePage();
+          break;
+        case 'admin':
+          root.innerHTML = renderAdminPage();
+          break;
+        case 'home':
+        default:
+          root.innerHTML = renderHomePage();
+          break;
+      }
+
+      if (window.lucide) window.lucide.createIcons({ root });
+      bindDynamicRouteEvents();
+    }
+
+    function bindDynamicRouteEvents() {
+      // Product Card clicks
+      document.querySelectorAll('[data-view-product]').forEach((el) => {
+        el.addEventListener('click', () => {
+          selectedGalleryIndex = 0;
+          navigateTo('product', { id: el.dataset.viewProduct });
+        });
+      });
+
+      // Category Quick Filter clicks
+      document.querySelectorAll('[data-filter-category]').forEach((el) => {
+        el.addEventListener('click', () => {
+          state.filters.category = el.dataset.filterCategory;
+          navigateTo('explore');
+        });
+      });
+
+      // Wishlist Toggle clicks
+      document.querySelectorAll('[data-toggle-wishlist]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.stopPropagation();
+          toggleWishlist(el.dataset.toggleWishlist);
+        });
+      });
+
+      // Seller Profile clicks
+      document.querySelectorAll('[data-view-seller]').forEach((el) => {
+        el.addEventListener('click', () => navigateTo('seller', { id: el.dataset.viewSeller }));
+      });
+
+      // Explore Filter Inputs
+      const syncExploreFilters = () => {
+        state.filters.search = document.getElementById('filter-search')?.value || '';
+        state.filters.category = document.getElementById('filter-category')?.value || 'All';
+        state.filters.brand = document.getElementById('filter-brand')?.value || 'All';
+        state.filters.minPrice = document.getElementById('filter-min-price')?.value || '';
+        state.filters.maxPrice = document.getElementById('filter-max-price')?.value || '';
+        state.filters.condition = document.getElementById('filter-condition')?.value || 'All';
+        state.filters.location = document.getElementById('filter-location')?.value || 'All';
+        state.filters.sort = document.getElementById('filter-sort')?.value || 'newest';
+        renderCurrentRoute();
+      };
+
+      ['filter-category', 'filter-brand', 'filter-condition', 'filter-location', 'filter-sort'].forEach((id) => {
+        document.getElementById(id)?.addEventListener('change', syncExploreFilters);
+      });
+      ['filter-search', 'filter-min-price', 'filter-max-price'].forEach((id) => {
+        document.getElementById(id)?.addEventListener('change', syncExploreFilters);
+      });
+
+      const resetFilters = () => {
+        state.filters = { search: '', category: 'All', brand: 'All', minPrice: '', maxPrice: '', condition: 'All', location: 'All', sort: 'newest' };
+        searchInput.value = '';
+        renderCurrentRoute();
+      };
+      document.getElementById('clear-filters-btn')?.addEventListener('click', resetFilters);
+      document.getElementById('empty-reset-filters')?.addEventListener('click', resetFilters);
+
+      // Product Detail Gallery Thumbnails, Contact & Report
+      document.querySelectorAll('[data-gallery-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedGalleryIndex = Number(btn.dataset.galleryIdx);
+          renderCurrentRoute();
+        });
+      });
+
+      document.getElementById('pd-contact-seller')?.addEventListener('click', () => {
+        const product = state.listings.find((l) => l.id === state.route.params.id);
+        if (product) startOrOpenConversation(product);
+      });
+
+      document.getElementById('pd-report-btn')?.addEventListener('click', () => {
+        openReportModal(state.route.params.id, 'listing');
+      });
+
+      // Owner Listing Actions (Edit, Mark Sold, Delete)
+      document.querySelectorAll('[data-edit-listing]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = state.listings.find((l) => l.id === btn.dataset.editListing);
+          if (!item) return;
+          state.sellWizard = {
+            step: 1,
+            editId: item.id,
+            category: item.category,
+            title: item.title,
+            brand: item.brand,
+            model: item.model || '',
+            condition: item.condition,
+            description: item.description,
+            specifications: item.specifications?.length ? [...item.specifications] : [{ key: 'Storage', value: '' }],
+            images: [...(item.images || [])],
+            price: String(item.price),
+            originalPrice: item.originalPrice ? String(item.originalPrice) : '',
+            sellerLocation: item.sellerLocation
+          };
+          navigateTo('sell');
+        });
+      });
+
+      document.querySelectorAll('[data-mark-sold]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const ok = await showConfirm('Mark Device as Sold?', 'This will display a SOLD badge on your listing.');
+          if (!ok) return;
+          await updateDoc(publicDoc('listings', btn.dataset.markSold), { status: 'sold' });
+          window.showToast('Listing marked as Sold!', 'success');
+        });
+      });
+
+      document.querySelectorAll('[data-delete-listing]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const ok = await showConfirm('Delete Listing Permanently?', 'This action cannot be undone.');
+          if (!ok) return;
+          await deleteDoc(publicDoc('listings', btn.dataset.deleteListing));
+          window.showToast('Listing deleted.', 'info');
+          if (state.route.name === 'product') navigateTo('explore');
+        });
+      });
+
+      // 7-Step Sell Wizard Event Bindings
+      bindSellWizardEvents();
+
+      // Messaging Events
+      document.querySelectorAll('[data-select-conv]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          subscribeToConversationMessages(btn.dataset.selectConv);
+          renderCurrentRoute();
+        });
+      });
+
+      document.getElementById('chat-send-form')?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const input = document.getElementById('chat-message-input');
+        const text = input.value.trim();
+        if (!text || !state.activeConversationId || !isAuthenticatedUser()) return;
+
+        const conv = state.conversations.find((c) => c.id === state.activeConversationId);
+        const uid = state.currentUser.uid;
+        const senderName = state.userProfile?.username || state.currentUser.email.split('@')[0];
+        const recipientId = conv?.participants.find((p) => p !== uid) || '';
+
+        input.value = '';
+        try {
+          const msgsCol = collection(db, 'artifacts', appId, 'public', 'data', 'conversations', state.activeConversationId, 'messages');
+          await addDoc(msgsCol, {
+            senderId: uid,
+            senderName,
+            text,
+            createdAt: serverTimestamp()
+          });
+          await updateDoc(publicDoc('conversations', state.activeConversationId), {
+            lastMessage: text,
+            unreadBy: recipientId,
+            updatedAt: serverTimestamp()
+          });
+        } catch (err) {
+          window.showToast('Failed to send message: ' + err.message, 'error');
+        }
+      });
+
+      // Profile Settings & Role Toggle
+      document.getElementById('profile-settings-form')?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!isAuthenticatedUser()) return;
+        const username = document.getElementById('prof-username').value.trim();
+        const location = document.getElementById('prof-location').value;
+        const bio = document.getElementById('prof-bio').value.trim();
+        try {
+          await updateDoc(publicDoc('users', state.currentUser.uid), { username, location, bio });
+          state.userProfile = { ...state.userProfile, username, location, bio };
+          updateHeaderUI();
+          window.showToast('Profile settings saved!', 'success');
+        } catch (err) {
+          window.showToast('Could not save profile: ' + err.message, 'error');
+        }
+      });
+
+      document.getElementById('toggle-admin-role-btn')?.addEventListener('click', async () => {
+        if (!isAuthenticatedUser()) return;
+        const nextRole = state.userProfile?.role === 'admin' ? 'user' : 'admin';
+        await updateDoc(publicDoc('users', state.currentUser.uid), { role: nextRole });
+        state.userProfile.role = nextRole;
+        updateHeaderUI();
+        window.showToast(`Account role updated to ${nextRole.toUpperCase()}.`, 'info');
+        renderCurrentRoute();
+      });
+
+      document.getElementById('profile-logout-btn')?.addEventListener('click', handleLogout);
+
+      // Admin Moderation Controls
+      document.querySelectorAll('[data-resolve-report]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          await updateDoc(publicDoc('reports', btn.dataset.resolveReport), { status: 'resolved' });
+          window.showToast('Report marked as resolved.', 'success');
+        });
+      });
+
+      document.querySelectorAll('[data-admin-status]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const [id, status] = btn.dataset.adminStatus.split(':');
+          await updateDoc(publicDoc('listings', id), { status });
+          window.showToast(`Listing status set to ${status}.`, 'info');
+        });
+      });
+
+      document.querySelectorAll('[data-toggle-suspend]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const [uid, val] = btn.dataset.toggleSuspend.split(':');
+          await updateDoc(publicDoc('users', uid), { suspended: val === '1' });
+          window.showToast(val === '1' ? 'User suspended.' : 'User unsuspended.', 'info');
+        });
+      });
+    }
+
+    function bindSellWizardEvents() {
+      const w = state.sellWizard;
+      document.querySelectorAll('[data-wizard-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          w.category = btn.dataset.wizardCat;
+          renderCurrentRoute();
+        });
+      });
+
+      document.querySelectorAll('[data-wizard-cond]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          w.condition = btn.dataset.wizardCond;
+          renderCurrentRoute();
+        });
+      });
+
+      document.getElementById('wiz-add-spec')?.addEventListener('click', () => {
+        captureWizardInputs();
+        w.specifications.push({ key: '', value: '' });
+        renderCurrentRoute();
+      });
+
+      document.querySelectorAll('[data-remove-spec]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          captureWizardInputs();
+          w.specifications.splice(Number(btn.dataset.removeSpec), 1);
+          renderCurrentRoute();
+        });
+      });
+
+      document.getElementById('wiz-file-input')?.addEventListener('change', async (e) => {
+        const files = Array.from(e.target.files || []);
+        for (const file of files) {
+          if (w.images.length >= 5) {
+            window.showToast('Maximum 5 images allowed per listing.', 'info');
+            break;
+          }
+          try {
+            const dataUrl = await compressImageFile(file);
+            w.images.push(dataUrl);
+          } catch (err) {
+            window.showToast(err.message, 'error');
+          }
+        }
+        renderCurrentRoute();
+      });
+
+      document.getElementById('wiz-add-url-btn')?.addEventListener('click', () => {
+        const urlInput = document.getElementById('wiz-img-url');
+        const url = urlInput?.value.trim();
+        if (!url || !url.startsWith('http')) {
+          window.showToast('Enter a valid https:// image URL.', 'error');
+          return;
+        }
+        if (w.images.length >= 5) {
+          window.showToast('Maximum 5 images allowed.', 'info');
+          return;
+        }
+        w.images.push(url);
+        renderCurrentRoute();
+      });
+
+      document.querySelectorAll('[data-remove-img]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          w.images.splice(Number(btn.dataset.removeImg), 1);
+          renderCurrentRoute();
+        });
+      });
+
+      document.getElementById('wiz-prev-btn')?.addEventListener('click', () => {
+        captureWizardInputs();
+        if (w.step > 1) w.step -= 1;
+        renderCurrentRoute();
+      });
+
+      document.getElementById('wiz-next-btn')?.addEventListener('click', () => {
+        captureWizardInputs();
+        // Step-by-step Validation
+        if (w.step === 2) {
+          if (w.title.trim().length < 5) return window.showToast('Please enter a descriptive product title (min 5 chars).', 'error');
+          if (!w.brand.trim()) return window.showToast('Please enter the brand name.', 'error');
+          if (w.description.trim().length < 15) return window.showToast('Please provide a detailed description (min 15 chars).', 'error');
+        }
+        if (w.step === 4 && w.images.length === 0) {
+          return window.showToast('Please upload at least 1 product photo (or add an image URL).', 'error');
+        }
+        if (w.step === 5) {
+          if (!w.price || Number(w.price) < 100) return window.showToast('Please enter a valid selling price in INR (₹100+).', 'error');
+        }
+        if (w.step < 7) w.step += 1;
+        renderCurrentRoute();
+      });
+
+      document.getElementById('wiz-publish-btn')?.addEventListener('click', async () => {
+        if (!isAuthenticatedUser()) return openAuthModal('login');
+        const btn = document.getElementById('wiz-publish-btn');
+        btn.disabled = true;
+        btn.textContent = 'Publishing to ELECTROX...';
+
+        try {
+          const payload = {
+            title: w.title.trim(),
+            category: w.category,
+            brand: w.brand.trim(),
+            model: w.model.trim() || w.brand.trim(),
+            price: Number(w.price),
+            originalPrice: w.originalPrice ? Number(w.originalPrice) : null,
+            condition: w.condition,
+            description: w.description.trim(),
+            specifications: w.specifications.filter((s) => s.key.trim() && s.value.trim()),
+            images: w.images,
+            sellerId: state.currentUser.uid,
+            sellerName: state.userProfile?.username || state.currentUser.email.split('@')[0],
+            sellerLocation: w.sellerLocation,
+            status: 'active',
+            featured: false
+          };
+
+          if (w.editId) {
+            await updateDoc(publicDoc('listings', w.editId), payload);
+            window.showToast('Listing updated successfully!', 'success');
+            const editedId = w.editId;
+            resetSellWizard();
+            navigateTo('product', { id: editedId });
+          } else {
+            const docRef = await addDoc(publicCol('listings'), {
+              ...payload,
+              createdAt: serverTimestamp()
+            });
+            window.showToast('Your electronic device is now live on ELECTROX!', 'success');
+            resetSellWizard();
+            navigateTo('product', { id: docRef.id });
+          }
+        } catch (err) {
+          window.showToast('Error publishing listing: ' + err.message, 'error');
+          btn.disabled = false;
+          btn.textContent = 'Publish Listing Now';
+        }
+      });
+    }
+
+    function captureWizardInputs() {
+      const w = state.sellWizard;
+      if (w.step === 2) {
+        w.title = document.getElementById('wiz-title')?.value || '';
+        w.brand = document.getElementById('wiz-brand')?.value || '';
+        w.model = document.getElementById('wiz-model')?.value || '';
+        w.description = document.getElementById('wiz-desc')?.value || '';
+      } else if (w.step === 3) {
+        document.querySelectorAll('[data-spec-key]').forEach((inp) => {
+          const idx = Number(inp.dataset.specKey);
+          if (w.specifications[idx]) w.specifications[idx].key = inp.value;
+        });
+        document.querySelectorAll('[data-spec-val]').forEach((inp) => {
+          const idx = Number(inp.dataset.specVal);
+          if (w.specifications[idx]) w.specifications[idx].value = inp.value;
+        });
+      } else if (w.step === 5) {
+        w.price = document.getElementById('wiz-price')?.value || '';
+        w.originalPrice = document.getElementById('wiz-orig-price')?.value || '';
+        w.sellerLocation = document.getElementById('wiz-location')?.value || 'Mumbai';
+      }
+    }
+
+    // Boot Application
+    renderCurrentRoute();
+    initAuth();
+  </script>
+</body>
+</html>
